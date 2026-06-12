@@ -1,0 +1,128 @@
+<div class="row-layout student-courses-container">
+  <div class="column-layout student-courses-column">
+    <div class="column-layout student-courses-header">
+      <h3 class="content">
+        My Courses
+      </h3>
+      <p class="content">
+        View and manage your enrolled courses.
+      </p>
+    </div>
+    <div class="row-layout student-courses-content">
+      <div class="column-layout student-courses-filters">
+        <div class="column-layout student-courses-header">
+          <igx-list class="student-category-list">
+            <igx-list-item [isHeader]="true">Category</igx-list-item>
+            <igx-list-item [selected]="this.studentCategoryListSelectedItem != null && this.studentCategoryListSelectedItem === '1'" (click)="studentCategoryListSelectedItem = '1'">
+              <span igxListLineTitle>Mathematics</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.studentCategoryListSelectedItem != null && this.studentCategoryListSelectedItem === '2'" (click)="studentCategoryListSelectedItem = '2'">
+              <span igxListLineTitle>Science</span>
+            </igx-list-item>
+          </igx-list>
+          <a class="ig-typography__body-2 student-category-see-more">
+            See more
+          </a>
+        </div>
+        <igx-list class="student-category-list">
+          <igx-list-item [isHeader]="true">Instructor</igx-list-item>
+          <igx-list-item [selected]="this.studentInstructorFilterSelectedItem != null && this.studentInstructorFilterSelectedItem === '1'" (click)="studentInstructorFilterSelectedItem = '1'">
+            <span igxListLineTitle>Mr. Smith</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.studentInstructorFilterSelectedItem != null && this.studentInstructorFilterSelectedItem === '2'" (click)="studentInstructorFilterSelectedItem = '2'">
+            <span igxListLineTitle>Ms. Johnson</span>
+          </igx-list-item>
+        </igx-list>
+      </div>
+      <div class="column-layout student-courses-right-content">
+        <div class="row-layout student-course-sorting">
+          <p class="student-course-results-count">
+            Showing 1-6 of 20 results
+          </p>
+          <igx-select type="box" placeholder="Sort by" class="student-sort-by-courses">
+            <igx-select-item value="popularity">
+              Popularity
+            </igx-select-item>
+            <igx-select-item value="price-asc">
+              Price: Low to High
+            </igx-select-item>
+          </igx-select>
+        </div>
+        <div class="row-layout student-course-cards">
+          <igx-card class="student-course-card-1">
+            <igx-card-media height="200px">
+              <img src="https://picsum.photos/seed/math/300/200" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Advanced Mathematics
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Dive deep into numerical theories.
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout student-course-card-1-content">
+                <div class="row-layout student-course-card-1-rating">
+                  <igc-rating [(ngModel)]="ngModel" class="student-course-card-1-stars"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (120)
+                  </p>
+                </div>
+                <h6 class="content">
+                  Highly Recommended
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="student-course-card-1-action">
+                  <igx-icon>
+                    arrow_forward
+                  </igx-icon>
+                  <span>View Course</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="student-course-card-1">
+            <igx-card-media height="200px">
+              <img src="https://picsum.photos/seed/biology/300/200" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Introduction to Biology
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Explore the world of biology.
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout student-course-card-1-content">
+                <div class="row-layout student-course-card-1-rating">
+                  <igc-rating [(ngModel)]="ngModel1" class="student-course-card-1-stars"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (200)
+                  </p>
+                </div>
+                <h6 class="content">
+                  Bestseller
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="student-course-card-1-action">
+                  <igx-icon>
+                    arrow_forward
+                  </igx-icon>
+                  <span>View Course</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

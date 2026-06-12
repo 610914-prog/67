@@ -1,0 +1,87 @@
+<div class="column-layout whiteboard-left-sidebar">
+  <button igxIconButton="flat">
+    <igx-icon>
+      edit
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      delete_sweep
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      category
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      text_fields
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      navigation
+    </igx-icon>
+  </button>
+</div>
+<div class="column-layout whiteboard-main-content">
+  <p class="master-words-list">
+    Master Words List
+  </p>
+</div>
+<div class="column-layout whiteboard-right-sidebar">
+  <igx-tabs class="right-sidebar-tabs">
+    <igx-tab-item class="right-sidebar-tab-people">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>1 People</span>
+      </igx-tab-header>
+    </igx-tab-item>
+    <igx-tab-item class="right-sidebar-tab-people">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>Chat</span>
+      </igx-tab-header>
+    </igx-tab-item>
+  </igx-tabs>
+  <igx-list class="participants-list">
+    <igx-list-item [selected]="this.participantsListSelectedItem != null && this.participantsListSelectedItem === '0'" (click)="participantsListSelectedItem = '0'">
+      <span igxListThumbnail>
+        <igx-avatar initials="JD" shape="circle" class="avatar-ks-6s-5-6"></igx-avatar>
+      </span>
+      <span igxListLineTitle>John Doe</span>
+      <span igxListLineSubTitle>Subtitle...</span>
+      <span igxListAction>
+        <igx-icon class="icon-kigjl">
+          mic
+        </igx-icon>
+        <igx-icon class="icon-kigjl">
+          videocam
+        </igx-icon>
+      </span>
+    </igx-list-item>
+    <igx-list-item [selected]="this.participantsListSelectedItem != null && this.participantsListSelectedItem === '1'" (click)="participantsListSelectedItem = '1'">
+      <span igxListThumbnail>
+        <igx-avatar initials="JS" shape="circle" class="avatar-ks-6s-5-6"></igx-avatar>
+      </span>
+      <span igxListLineTitle>Jane Smith</span>
+      <span igxListLineSubTitle>Subtitle...</span>
+      <span igxListAction>
+        <igx-icon class="icon-kigjl">
+          mic_off
+        </igx-icon>
+        <igx-icon class="icon-kigjl">
+          videocam_off
+        </igx-icon>
+      </span>
+    </igx-list-item>
+  </igx-list>
+  <igx-input-group type="box" class="whiteboard-chat-input">
+    <igx-suffix>
+      <igx-icon class="icon-kigjl">
+        send
+      </igx-icon>
+    </igx-suffix>
+    <input type="text" [(ngModel)]="value" placeholder="Type a message..." igxInput />
+    <label igxLabel>Label</label>
+  </igx-input-group>
+</div>

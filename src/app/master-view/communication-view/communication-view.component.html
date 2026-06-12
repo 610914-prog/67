@@ -1,0 +1,62 @@
+<igx-snackbar actionText="View" [displayTime]="5000" (clicked)="chatNotificationSnackbar.toggle()" #chatNotificationSnackbar class="chat-notification-snackbar">
+  New message in 'General Discussion'
+</igx-snackbar>
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="communication-navigation-drawer">
+  <ng-template igxDrawer>
+    <igx-input-group type="box" class="communication-search-channels">
+      <igx-prefix>
+        <igx-icon class="icon-9-9-3kw-2">
+          search
+        </igx-icon>
+      </igx-prefix>
+      <input type="text" [(ngModel)]="value" placeholder="Search channels..." igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+    <div igxDrawerItem>
+      <span>General Discussion</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Math Tutoring</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Science Club</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout communication-content">
+  <h3 class="communication-view-title">
+    General Discussion
+  </h3>
+  <igx-tabs class="communication-tabs">
+    <igx-tab-item class="communication-tab-discussion">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>Discussion</span>
+      </igx-tab-header>
+    </igx-tab-item>
+    <igx-tab-item class="communication-tab-discussion">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>People</span>
+      </igx-tab-header>
+    </igx-tab-item>
+  </igx-tabs>
+  <div class="column-layout discussion-messages">
+    <p class="message-1">
+      **John Doe:** Hello everyone! How are you?
+    </p>
+    <p class="message-2">
+      **You:** I'm great, thanks!
+    </p>
+    <p class="message-1">
+      **Jane Smith:** Doing well!
+    </p>
+  </div>
+  <igx-input-group type="box" class="communication-search-channels">
+    <igx-suffix>
+      <igx-icon class="icon-9-9-3kw-2">
+        send
+      </igx-icon>
+    </igx-suffix>
+    <input type="text" [(ngModel)]="value1" placeholder="Type your message here..." igxInput />
+    <label igxLabel>Label</label>
+  </igx-input-group>
+</div>

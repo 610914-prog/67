@@ -1,0 +1,55 @@
+<div class="row-layout teacher-assignments-container">
+  <div class="column-layout teacher-assignments-column">
+    <div class="column-layout teacher-assignments-header">
+      <h3 class="content">
+        My Assignments
+      </h3>
+      <p class="content">
+        Create and manage assignments for your students.
+      </p>
+    </div>
+    <igx-input-group type="box" class="teacher-assignments-search-input">
+      <igx-prefix>
+        <igx-icon class="teacher-assignments-search-icon">
+          search
+        </igx-icon>
+      </igx-prefix>
+      <input type="text" [(ngModel)]="value" placeholder="Search assignments..." igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+    <igx-list class="teacher-assignments-list">
+      <igx-list-item [selected]="this.teacherAssignmentsListSelectedItem != null && this.teacherAssignmentsListSelectedItem === '0'" (click)="teacherAssignmentsListSelectedItem = '0'">
+        <span igxListThumbnail>
+          <igx-avatar shape="circle" class="teacher-assignment-avatar-1">
+            <igx-icon>
+              assignment
+            </igx-icon>
+          </igx-avatar>
+        </span>
+        <span igxListLineTitle>Algebra Homework 1</span>
+        <span igxListLineSubTitle>Course: Advanced Mathematics</span>
+        <span igxListAction>
+          <igx-icon class="teacher-assignments-search-icon">
+            edit
+          </igx-icon>
+        </span>
+      </igx-list-item>
+      <igx-list-item [selected]="this.teacherAssignmentsListSelectedItem != null && this.teacherAssignmentsListSelectedItem === '1'" (click)="teacherAssignmentsListSelectedItem = '1'">
+        <span igxListThumbnail>
+          <igx-avatar shape="circle" class="teacher-assignment-avatar-1">
+            <igx-icon>
+              science
+            </igx-icon>
+          </igx-avatar>
+        </span>
+        <span igxListLineTitle>Physics Lab Report</span>
+        <span igxListLineSubTitle>Course: Intro to Physics</span>
+        <span igxListAction>
+          <igx-icon class="teacher-assignments-search-icon">
+            edit
+          </igx-icon>
+        </span>
+      </igx-list-item>
+    </igx-list>
+  </div>
+</div>

@@ -1,0 +1,3 @@
+export const Invoices: Record<string, any> = {
+  'InvoicesTypeInvoices': [{"invoice_id":1,"customer_name":"Alice Johnson","amount":250.75,"status":"paid","issue_date":"2024-01-10","due_date":"2024-01-24"},{"invoice_id":2,"customer_name":"Bob Smith","amount":480,"status":"unpaid","issue_date":"2024-02-05","due_date":"2024-02-19"},{"invoice_id":3,"customer_name":"Carol White","amount":1200.5,"status":"overdue","issue_date":"2023-12-15","due_date":"2023-12-29"},{"invoice_id":4,"customer_name":"David Lee","amount":320,"status":"paid","issue_date":"2024-03-01","due_date":"2024-03-15"},{"invoice_id":5,"customer_name":"Eva Green","amount":675.25,"status":"unpaid","issue_date":"2024-03-10","due_date":"2024-03-24"}],
+};

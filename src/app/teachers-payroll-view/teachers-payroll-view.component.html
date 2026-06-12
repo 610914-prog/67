@@ -1,0 +1,13 @@
+<div class="column-layout teachers-payroll-container">
+  <h3 class="content">
+    Teachers Payroll
+  </h3>
+  <p class="content">
+    Manage teacher salaries and payments.
+  </p>
+  <igx-grid [data]="teachersPayrollPayrollData" primaryKey="name" [allowFiltering]="true" filterMode="excelStyleFilter" class="teachers-payroll-grid">
+    <igx-column field="name" header="Teacher Name" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="salary" header="Salary" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="payment_status" header="Payment Status" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+  </igx-grid>
+</div>

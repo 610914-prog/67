@@ -1,0 +1,157 @@
+<div class="row-layout quizzes-management-row">
+  <div class="column-layout quizzes-management-column">
+    <div class="row-layout quizzes-header-buttons">
+      <div class="column-layout quizzes-header-text">
+        <h3 class="content">
+          Quizzes &amp; Tests
+        </h3>
+        <p class="content">
+          Access and complete your assigned quizzes and tests.
+        </p>
+      </div>
+      <div class="row-layout quizzes-action-buttons">
+        <button igxButton="contained" type="button" class="take-new-quiz-button">
+          <igx-icon>
+            quiz
+          </igx-icon>
+          <span>Take New Quiz</span>
+        </button>
+        <button igxButton="outlined" type="button" class="take-new-quiz-button">
+          Review Past Quizzes
+        </button>
+      </div>
+    </div>
+    <div class="row-layout quizzes-filter-search">
+      <igx-input-group type="search" class="quizzes-search-input">
+        <igx-prefix>
+          <igx-icon class="icon-3ohx-7l">
+            search
+          </igx-icon>
+        </igx-prefix>
+        <input type="search" [(ngModel)]="value" placeholder="Search quizzes..." igxInput />
+        <label igxLabel>Search</label>
+      </igx-input-group>
+      <div class="row-layout quizzes-filter-dropdowns">
+        <igx-select type="box" placeholder="Filter by category" class="filter-quiz-category">
+          <igx-select-item value="all">
+            All Categories
+          </igx-select-item>
+          <igx-select-item value="math">
+            Mathematics
+          </igx-select-item>
+          <igx-select-item value="science">
+            Science
+          </igx-select-item>
+        </igx-select>
+        <igx-select type="box" placeholder="Filter by status" class="filter-quiz-category">
+          <igx-select-item value="all">
+            All Statuses
+          </igx-select-item>
+          <igx-select-item value="pending">
+            Pending
+          </igx-select-item>
+          <igx-select-item value="completed">
+            Completed
+          </igx-select-item>
+          <igx-select-item value="overdue">
+            Overdue
+          </igx-select-item>
+        </igx-select>
+      </div>
+    </div>
+    <div class="column-layout quizzes-card-layout-section">
+      <div class="row-layout quizzes-cards-row">
+        <igx-card class="quiz-card-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              Algebra Quiz 1
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Due: Dec 20, 2023
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout quiz-card-1-content">
+              <p class="quiz-card-1-description">
+                Test your knowledge on basic algebraic operations.
+              </p>
+              <div class="row-layout quiz-card-1-status">
+                <igx-badge value="Pending" class="quiz-card-1-badge"></igx-badge>
+              </div>
+            </div>
+          </igx-card-content>
+          <igx-card-actions>
+            <ng-container igxStart>
+              <button igxButton="contained" type="button" class="quiz-card-1-action">
+                <igx-icon>
+                  play_arrow
+                </igx-icon>
+                <span>Start Quiz</span>
+              </button>
+            </ng-container>
+          </igx-card-actions>
+        </igx-card>
+        <igx-card class="quiz-card-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              Biology Midterm
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Due: Dec 25, 2023
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout quiz-card-1-content">
+              <p class="quiz-card-1-description">
+                Comprehensive exam covering cell biology and genetics.
+              </p>
+              <div class="row-layout quiz-card-1-status">
+                <igx-badge value="Pending" class="quiz-card-1-badge"></igx-badge>
+              </div>
+            </div>
+          </igx-card-content>
+          <igx-card-actions>
+            <ng-container igxStart>
+              <button igxButton="contained" type="button" class="quiz-card-1-action">
+                <igx-icon>
+                  play_arrow
+                </igx-icon>
+                <span>Start Quiz</span>
+              </button>
+            </ng-container>
+          </igx-card-actions>
+        </igx-card>
+        <igx-card class="quiz-card-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              English Grammar Test
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Completed: Nov 10, 2023
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout quiz-card-1-content">
+              <p class="quiz-card-1-description">
+                Review your understanding of English grammar rules.
+              </p>
+              <div class="row-layout quiz-card-1-status">
+                <igx-badge type="success" value="Completed" class="quiz-card-1-badge"></igx-badge>
+              </div>
+            </div>
+          </igx-card-content>
+          <igx-card-actions>
+            <ng-container igxStart>
+              <button igxButton="outlined" type="button" class="quiz-card-1-action">
+                <igx-icon>
+                  remove_red_eye
+                </igx-icon>
+                <span>View Results</span>
+              </button>
+            </ng-container>
+          </igx-card-actions>
+        </igx-card>
+      </div>
+    </div>
+  </div>
+</div>

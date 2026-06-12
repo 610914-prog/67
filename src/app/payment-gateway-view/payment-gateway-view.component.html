@@ -1,0 +1,60 @@
+<div class="column-layout payment-gateway-container">
+  <h3 class="content">
+    Heading
+  </h3>
+  <p class="content">
+    Body 1
+  </p>
+  <div class="column-layout payment-methods-section">
+    <igx-card class="credit-card-payment-card">
+      <igx-card-header>
+        <div igxCardThumbnail>
+          <igx-avatar shape="circle">
+            <igx-icon>
+              credit_card
+            </igx-icon>
+          </igx-avatar>
+        </div>
+        <h3 igxCardHeaderTitle>
+          Credit/Debit Card
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          Pay securely with your card
+        </h5>
+      </igx-card-header>
+      <igx-card-actions>
+        <ng-container igxStart>
+          <button igxButton="contained" type="button" class="pay-with-card-button">
+            Button
+          </button>
+        </ng-container>
+        <ng-container igxEnd></ng-container>
+      </igx-card-actions>
+    </igx-card>
+    <igx-card class="credit-card-payment-card">
+      <igx-card-header>
+        <div igxCardThumbnail>
+          <igx-avatar shape="circle">
+            <igx-icon>
+              payments
+            </igx-icon>
+          </igx-avatar>
+        </div>
+        <h3 igxCardHeaderTitle>
+          PayPal
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          Pay with your PayPal account
+        </h5>
+      </igx-card-header>
+      <igx-card-actions>
+        <ng-container igxStart>
+          <button igxButton="contained" type="button" class="pay-with-card-button">
+            Button
+          </button>
+        </ng-container>
+        <ng-container igxEnd></ng-container>
+      </igx-card-actions>
+    </igx-card>
+  </div>
+</div>

@@ -1,0 +1,56 @@
+<h3 class="student-courses-title">
+  My Courses
+</h3>
+<igx-input-group type="box" class="student-courses-search">
+  <igx-prefix>
+    <igx-icon class="icon-r-4ufy">
+      search
+    </igx-icon>
+  </igx-prefix>
+  <input type="text" [(ngModel)]="value" placeholder="Search courses..." igxInput />
+  <label igxLabel>Label</label>
+</igx-input-group>
+<div class="row-layout student-courses-list">
+  <igx-card class="student-course-card-1">
+    <igx-card-media height="200px">
+      <img src="https://picsum.photos/seed/math/300/200" alt="" class="image" />
+    </igx-card-media>
+    <igx-card-header>
+      <h3 igxCardHeaderTitle>
+        Advanced Mathematics
+      </h3>
+      <h5 igxCardHeaderSubtitle>
+        Instructor: Mr. Smith
+      </h5>
+    </igx-card-header>
+    <igx-card-actions>
+      <ng-container igxStart>
+        <button igxButton="flat" type="button" class="button-cvoh-9x">
+          View Progress
+        </button>
+      </ng-container>
+      <ng-container igxEnd></ng-container>
+    </igx-card-actions>
+  </igx-card>
+  <igx-card class="student-course-card-1">
+    <igx-card-media height="200px">
+      <img src="https://picsum.photos/seed/biology/300/200" alt="" class="image" />
+    </igx-card-media>
+    <igx-card-header>
+      <h3 igxCardHeaderTitle>
+        Introduction to Biology
+      </h3>
+      <h5 igxCardHeaderSubtitle>
+        Instructor: Ms. Johnson
+      </h5>
+    </igx-card-header>
+    <igx-card-actions>
+      <ng-container igxStart>
+        <button igxButton="flat" type="button" class="button-cvoh-9x">
+          View Progress
+        </button>
+      </ng-container>
+      <ng-container igxEnd></ng-container>
+    </igx-card-actions>
+  </igx-card>
+</div>

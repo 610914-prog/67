@@ -1,0 +1,43 @@
+<igx-navbar class="admin-navbar">
+  <igx-navbar-action>
+    <button igxIconButton="flat" [igxToggleAction]="adminNavDrawer" class="admin-menu-button">
+      <igx-icon>
+        menu
+      </igx-icon>
+    </button>
+  </igx-navbar-action>
+  <igx-navbar-title class="navbar-content">
+    <h6 class="h6">
+      Admin Portal
+    </h6>
+  </igx-navbar-title>
+  <button igxIconButton="flat" class="admin-menu-button">
+    <igx-icon>
+      notifications
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat" class="admin-menu-button">
+    <igx-icon>
+      account_circle
+    </igx-icon>
+  </button>
+</igx-navbar>
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" #adminNavDrawer class="admin-nav-drawer">
+  <ng-template igxDrawer>
+    <div igxDrawerItem [active]="isActive(`/admin-dashboard-view-page`)" [routerLink]="[`/admin-dashboard-view-page`]">
+      <span>Dashboard</span>
+    </div>
+    <div igxDrawerItem [active]="isActive(`/admin-students-view`)" [routerLink]="[`/admin-students-view`]">
+      <span>Manage Students</span>
+    </div>
+    <div igxDrawerItem [active]="isActive(`/admin-teachers-view-1`)" [routerLink]="[`/admin-teachers-view-1`]">
+      <span>Manage Teachers</span>
+    </div>
+    <div igxDrawerItem [active]="isActive(`/admin-settings-view`)" [routerLink]="[`/admin-settings-view`]">
+      <span>Settings</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout admin-portal-view-container">
+  <router-outlet></router-outlet>
+</div>

@@ -1,0 +1,208 @@
+<div class="column-layout create-invoice-container">
+  <div class="row-layout invoice-header">
+    <div class="column-layout logo-contact-column">
+      <img src="https://picsum.photos/50/50" alt="" class="va-logo-image" />
+      <p class="va-classes-text">
+        VA Classes
+      </p>
+      <p class="ig-typography__caption va-classes-text">
+        vaclasses.live
+      </p>
+      <p class="ig-typography__caption va-classes-text">
+        varunbajpai&#64;gmail.com
+      </p>
+    </div>
+    <div class="column-layout tax-invoice-column">
+      <h3 class="content">
+        TAX INVOICE
+      </h3>
+      <p class="va-classes-text">
+        INV-2026-001
+      </p>
+      <p class="ig-typography__caption va-classes-text">
+        12 June 2026
+      </p>
+    </div>
+  </div>
+  <div class="row-layout invoice-header">
+    <div class="column-layout bill-to-section">
+      <p class="va-classes-text">
+        BILL TO
+      </p>
+      <p class="ig-typography__caption va-classes-text">
+        Assign Student
+      </p>
+      <igx-select type="box" placeholder="Daskh Kumar (Grade 7 Mathematics)" class="user-input">
+        <igx-select-item value="daksh">
+          Daskh Kumar (Grade 7 Mathematics)
+        </igx-select-item>
+        <label igxLabel>Label/Placeholder</label>
+      </igx-select>
+      <igx-card class="student-details-card">
+        <igx-card-header>
+          <h3 igxCardHeaderTitle>
+            Daksh Kumar
+          </h3>
+          <h5 igxCardHeaderSubtitle>
+            student&#64;vaclasses.live&amp;#xA;+91 99999 88888
+          </h5>
+        </igx-card-header>
+        <igx-card-actions>
+          <ng-container igxStart>
+            <button igxButton="flat" type="button" class="button">
+              Button
+            </button>
+          </ng-container>
+          <ng-container igxEnd>
+            <button igxIconButton="flat">
+              <igx-icon>
+                favorite
+              </igx-icon>
+            </button>
+            <button igxIconButton="flat">
+              <igx-icon>
+                bookmark
+              </igx-icon>
+            </button>
+            <button igxIconButton="flat">
+              <igx-icon>
+                share
+              </igx-icon>
+            </button>
+          </ng-container>
+        </igx-card-actions>
+      </igx-card>
+    </div>
+    <div class="column-layout bill-to-section">
+      <p class="va-classes-text">
+        INVOICE NO.
+      </p>
+      <p class="ig-typography__body-2 va-classes-text">
+        INV-2026-001
+      </p>
+      <p class="va-classes-text">
+        ISSUE DATE
+      </p>
+      <p class="ig-typography__body-2 va-classes-text">
+        12 June 2026
+      </p>
+      <p class="va-classes-text">
+        DUE DATE
+      </p>
+      <igx-date-picker placeholder="19-06-2026" type="border" class="due-date-picker">
+        <label igxLabel>Date</label>
+      </igx-date-picker>
+      <p class="va-classes-text">
+        PAYMENT STATUS
+      </p>
+      <igx-select type="box" placeholder="Unpaid" class="user-input">
+        <igx-select-item value="unpaid">
+          Unpaid
+        </igx-select-item>
+        <igx-select-item value="paid">
+          Paid
+        </igx-select-item>
+        <label igxLabel>Label/Placeholder</label>
+      </igx-select>
+    </div>
+  </div>
+  <div class="column-layout course-modules-section">
+    <p class="va-classes-text">
+      COURSE MODULES
+    </p>
+    <button igxButton="outlined" type="button" class="button">
+      + Add Row
+    </button>
+    <igx-grid [data]="northwindEmployees" primaryKey="employeeID" [allowFiltering]="true" filterMode="excelStyleFilter" class="course-modules-grid">
+      <igx-column field="description" header="DESCRIPTION" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="sessions" header="SESSIONS" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="rate" header="RATE (RS)" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="total" header="TOTAL" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    </igx-grid>
+  </div>
+  <div class="column-layout summary-section">
+    <div class="row-layout subtotal-row">
+      <p class="ig-typography__body-2 va-classes-text">
+        Subtotal
+      </p>
+      <p class="ig-typography__body-2 va-classes-text">
+        Rs. 4500
+      </p>
+    </div>
+    <div class="row-layout subtotal-row">
+      <p class="ig-typography__body-2 va-classes-text">
+        Discount (%)
+      </p>
+      <igx-input-group type="border" class="discount-input">
+        <input type="number" [ngModel]="value" placeholder="0" igxInput (ngModelChange)="value = stringToNumber($event)" />
+        <label igxLabel>Label</label>
+      </igx-input-group>
+    </div>
+    <div class="row-layout subtotal-row">
+      <p class="ig-typography__body-2 va-classes-text">
+        Tax (%)
+      </p>
+      <igx-input-group type="border" class="discount-input">
+        <input type="number" [ngModel]="value1" placeholder="18" igxInput (ngModelChange)="value1 = stringToNumber($event)" />
+        <label igxLabel>Label</label>
+      </igx-input-group>
+    </div>
+    <div class="row-layout subtotal-row">
+      <p class="ig-typography__body-2 va-classes-text">
+        Taxable Value
+      </p>
+      <p class="ig-typography__body-2 va-classes-text">
+        Rs. 4500
+      </p>
+    </div>
+    <div class="row-layout subtotal-row">
+      <p class="ig-typography__body-2 va-classes-text">
+        Discount Applied
+      </p>
+      <p class="ig-typography__body-2 va-classes-text">
+        Rs. 0
+      </p>
+    </div>
+    <div class="row-layout subtotal-row">
+      <p class="ig-typography__body-2 va-classes-text">
+        CGST 9%
+      </p>
+      <p class="ig-typography__body-2 va-classes-text">
+        Rs. 405
+      </p>
+    </div>
+    <div class="row-layout subtotal-row">
+      <p class="ig-typography__body-2 va-classes-text">
+        SGST 9%
+      </p>
+      <p class="ig-typography__body-2 va-classes-text">
+        Rs. 405
+      </p>
+    </div>
+    <div class="row-layout subtotal-row">
+      <p class="content">
+        Grand Total
+      </p>
+      <p class="content">
+        Rs. 5310
+      </p>
+    </div>
+  </div>
+  <div class="column-layout terms-notes-section">
+    <p class="va-classes-text">
+      TERMS &amp; NOTES
+    </p>
+    <igx-input-group type="box" class="user-input">
+      <label igxLabel>Label/Placeholder</label>
+      <textarea [(ngModel)]="value2" igxInput></textarea>
+    </igx-input-group>
+  </div>
+  <div class="row-layout subtotal-row">
+    <p class="ig-typography__caption footer-text-left">
+      VA Classes • vaclasses.live
+    </p>
+    <p class="ig-typography__caption footer-text-left">
+      Audit Module Generated
+    </p>
+  </div>
+</div>

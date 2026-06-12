@@ -1,0 +1,53 @@
+:host {
+  height: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+}
+.content {
+  height: max-content;
+  min-width: min-content;
+}
+.icon-r-6-8z-5k {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+}
+.no-assignments-icon {
+  --size: 48px;
+  font-size: 48px;
+  width: 48px;
+  height: 48px;
+}
+.learner-assignments-search {
+  height: max-content;
+  min-width: min-content;
+}
+.learner-assignments-tabs {
+  height: max-content;
+  min-width: 0;
+  min-height: 0;
+}
+.learner-assignments-tab-my-courses {
+  min-width: 100%;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.no-assignments-message {
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}

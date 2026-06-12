@@ -1,0 +1,39 @@
+<h3 class="learner-calendar-title">
+  Calendar
+</h3>
+<div class="row-layout learner-calendar-controls">
+  <igx-buttongroup class="user-input">
+    <button igxButton>
+      Upcoming
+    </button>
+    <button igxButton>
+      Past
+    </button>
+  </igx-buttongroup>
+  <button igxButton="flat" type="button" class="learner-calendar-today-button">
+    Today
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      chevron_left
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      chevron_right
+    </igx-icon>
+  </button>
+  <igx-select type="box" class="user-input">
+    <igx-select-item value="weekly">
+      Weekly
+    </igx-select-item>
+    <igx-select-item value="daily">
+      Daily
+    </igx-select-item>
+    <igx-select-item value="monthly">
+      Monthly
+    </igx-select-item>
+    <label igxLabel>View</label>
+  </igx-select>
+</div>
+<igx-calendar [hasHeader]="true" headerOrientation="horizontal" [value]="date" class="learner-main-calendar"></igx-calendar>

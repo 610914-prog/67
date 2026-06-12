@@ -1,0 +1,61 @@
+<div class="row-layout invoice-page-row-layout">
+  <div class="column-layout invoice-page-column-layout">
+    <div class="row-layout invoice-header-buttons">
+      <div class="column-layout invoice-header-text">
+        <h3 class="content">
+          Invoice Management
+        </h3>
+        <p class="content">
+          Create and manage invoices for your students and teachers.
+        </p>
+      </div>
+      <div class="row-layout invoice-action-buttons">
+        <button igxButton="contained" type="button" class="generate-invoice-button">
+          <igx-icon>
+            receipt
+          </igx-icon>
+          <span>Generate New Invoice</span>
+        </button>
+        <button igxButton="outlined" type="button" class="generate-invoice-button">
+          Export Invoices
+        </button>
+      </div>
+    </div>
+    <div class="row-layout invoice-filter-search">
+      <igx-input-group type="search" class="invoice-search-input">
+        <igx-prefix>
+          <igx-icon class="invoice-search-icon">
+            search
+          </igx-icon>
+        </igx-prefix>
+        <input type="search" [(ngModel)]="value" placeholder="Search invoices..." igxInput />
+        <label igxLabel>Label</label>
+      </igx-input-group>
+      <div class="row-layout invoice-filter-dropdowns">
+        <igx-select type="box" placeholder="Filter by status" class="user-input">
+          <igx-select-item value="all">
+            All Statuses
+          </igx-select-item>
+          <igx-select-item value="paid">
+            Paid
+          </igx-select-item>
+          <igx-select-item value="pending">
+            Pending
+          </igx-select-item>
+          <igx-select-item value="overdue">
+            Overdue
+          </igx-select-item>
+        </igx-select>
+        <igx-date-picker placeholder="Filter by date" type="border" class="user-input"></igx-date-picker>
+      </div>
+    </div>
+    <igx-grid [data]="invoicesDataInvoices" primaryKey="invoice_id" [allowFiltering]="true" filterMode="excelStyleFilter" class="invoice-grid">
+      <igx-column field="invoice_id" header="Invoice ID" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="customer_name" header="Customer Name" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="amount" header="Amount" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="status" header="Status" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="issue_date" header="Issue Date" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="due_date" header="Due Date" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    </igx-grid>
+  </div>
+</div>

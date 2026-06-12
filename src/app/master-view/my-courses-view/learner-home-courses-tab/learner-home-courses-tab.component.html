@@ -1,0 +1,32 @@
+<h3 class="content">
+  My Courses
+</h3>
+<igx-input-group type="box" class="learner-courses-search">
+  <igx-prefix>
+    <igx-icon class="icon-won-6ls">
+      search
+    </igx-icon>
+  </igx-prefix>
+  <input type="text" [(ngModel)]="value" placeholder="Search courses..." igxInput />
+  <label igxLabel>Label</label>
+</igx-input-group>
+<igx-tabs class="learner-courses-tabs">
+  <igx-tab-item class="learner-courses-tab-my-courses">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>My Courses</span>
+    </igx-tab-header>
+  </igx-tab-item>
+  <igx-tab-item class="learner-courses-tab-my-courses">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Assignments</span>
+    </igx-tab-header>
+  </igx-tab-item>
+</igx-tabs>
+<div class="column-layout no-active-courses-message">
+  <igx-icon class="no-active-courses-icon">
+    school_off
+  </igx-icon>
+  <p class="content">
+    There is no active course.
+  </p>
+</div>

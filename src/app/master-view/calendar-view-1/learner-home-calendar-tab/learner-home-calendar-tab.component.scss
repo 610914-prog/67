@@ -1,0 +1,42 @@
+:host {
+  height: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+}
+.learner-calendar-title {
+  height: max-content;
+  min-width: min-content;
+}
+.learner-main-calendar {
+  width: max-content;
+  height: max-content;
+  min-width: max-content;
+}
+.row-layout {
+  display: flex;
+}
+.learner-calendar-controls {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.user-input {
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}
+.learner-calendar-today-button {
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}

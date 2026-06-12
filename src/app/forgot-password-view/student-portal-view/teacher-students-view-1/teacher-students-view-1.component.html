@@ -1,0 +1,47 @@
+<div class="row-layout teacher-students-container">
+  <div class="column-layout teacher-students-column">
+    <div class="column-layout teacher-students-header">
+      <h3 class="content">
+        My Students
+      </h3>
+      <p class="content">
+        View and manage your students.
+      </p>
+    </div>
+    <igx-input-group type="box" class="teacher-students-search-input">
+      <igx-prefix>
+        <igx-icon class="teacher-students-search-icon">
+          search
+        </igx-icon>
+      </igx-prefix>
+      <input type="text" [(ngModel)]="value" placeholder="Search students..." igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+    <igx-list class="teacher-students-list">
+      <igx-list-item [selected]="this.teacherStudentsListSelectedItem1 != null && this.teacherStudentsListSelectedItem1 === '0'" (click)="teacherStudentsListSelectedItem1 = '0'">
+        <span igxListThumbnail>
+          <igx-avatar initials="SA" shape="circle" class="teacher-student-avatar-1"></igx-avatar>
+        </span>
+        <span igxListLineTitle>Student A</span>
+        <span igxListLineSubTitle>Math Grade 7</span>
+        <span igxListAction>
+          <igx-icon class="teacher-students-search-icon">
+            arrow_forward
+          </igx-icon>
+        </span>
+      </igx-list-item>
+      <igx-list-item [selected]="this.teacherStudentsListSelectedItem1 != null && this.teacherStudentsListSelectedItem1 === '1'" (click)="teacherStudentsListSelectedItem1 = '1'">
+        <span igxListThumbnail>
+          <igx-avatar initials="SB" shape="circle" class="teacher-student-avatar-1"></igx-avatar>
+        </span>
+        <span igxListLineTitle>Student B</span>
+        <span igxListLineSubTitle>Physics Grade 9</span>
+        <span igxListAction>
+          <igx-icon class="teacher-students-search-icon">
+            arrow_forward
+          </igx-icon>
+        </span>
+      </igx-list-item>
+    </igx-list>
+  </div>
+</div>

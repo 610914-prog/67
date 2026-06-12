@@ -1,0 +1,83 @@
+<div class="row-layout login-form-container">
+  <form #loginForm class="column-layout login-form">
+    <div class="column-layout login-header">
+      <h4 class="content">
+        Sign In
+      </h4>
+      <h6 class="content">
+        Login to your account
+      </h6>
+    </div>
+    <div class="row-layout social-login-buttons">
+      <button igxButton="outlined" type="button" class="google-login-button">
+        <igx-icon>
+          web_stories
+        </igx-icon>
+        <span>Google</span>
+      </button>
+      <button igxButton="outlined" type="button" class="google-login-button">
+        <igx-icon family="imx-icon" name="imx-apple-app-store"></igx-icon>
+        <span>Apple</span>
+      </button>
+      <button igxButton="outlined" type="button" class="google-login-button">
+        <igx-icon family="imx-icon" name="imx-facebook-messenger"></igx-icon>
+        <span>Facebook</span>
+      </button>
+    </div>
+    <div class="row-layout or-continue-with-separator">
+      <div class="row-layout separator-left"></div>
+      <p class="ig-typography__overline or-continue-with-text">
+        OR CONTINUE WITH
+      </p>
+      <div class="row-layout separator-left"></div>
+    </div>
+    <div class="column-layout login-credentials">
+      <igx-input-group type="border" class="email-input">
+        <input type="email" [(ngModel)]="value" placeholder="Enter your email" required="true" igxInput #igxInput />
+        <label igxLabel>Email</label>
+        @if (igxInput.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="email-input">
+        <input type="password" [(ngModel)]="value1" placeholder="Enter your password" required="true" igxInput #igxInput1 />
+        <label igxLabel>Password</label>
+        @if (igxInput1.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <div class="row-layout remember-me-forgot-password-row">
+        <igx-checkbox labelPosition="after" [(ngModel)]="checked" class="remember-me-checkbox">
+          Remember me
+        </igx-checkbox>
+        <a href="#" target="password-reset-view" class="ig-typography__body-2 forgot-password-link">
+          Forgot password?
+        </a>
+      </div>
+      <button igxButton="contained" type="submit" class="login-button">
+        Login
+      </button>
+      <div class="unsupported">
+        Unsupported component
+      </div>
+      <div class="unsupported">
+        Unsupported component
+      </div>
+      <div class="unsupported_1">
+        Unsupported component
+      </div>
+    </div>
+    <div class="row-layout login-footer">
+      <p class="ig-typography__body-2 content">
+        Don't have an account?
+      </p>
+      <a href="#" target="new-sign-up-view" class="ig-typography__body-2 register-link">
+        Sign Up
+      </a>
+    </div>
+  </form>
+</div>
+<img src="/assets/a-beautiful-vibrant-online-lea-917b1b45f986.png" alt="" class="login-image" />
+<igx-snackbar [displayTime]="3000" class="login-snackbar">
+  Invalid credentials. Please try again.
+</igx-snackbar>

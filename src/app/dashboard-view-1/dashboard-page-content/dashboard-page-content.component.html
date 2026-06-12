@@ -1,0 +1,273 @@
+<div class="row-layout dashboard-page-row-layout">
+  <div class="column-layout dashboard-page-column-layout">
+    <div class="column-layout header-title-block-dashboard">
+      <h3 class="content">
+        Dashboard
+      </h3>
+      <p class="content">
+        Welcome to your personalized student dashboard. Stay updated on your progress, upcoming sessions, and course activities.
+      </p>
+    </div>
+    <div class="row-layout dashboard-metrics-row">
+      <igx-card class="upcoming-sessions-card">
+        <igx-card-header>
+          <div igxCardThumbnail>
+            <igx-avatar shape="circle" class="upcoming-sessions-avatar upcoming-sessions-avatar_1">
+              <igx-icon class="icon">
+                event
+              </igx-icon>
+            </igx-avatar>
+          </div>
+          <h3 igxCardHeaderTitle>
+            Upcoming Sessions
+          </h3>
+          <h5 igxCardHeaderSubtitle>
+        </h5>
+        </igx-card-header>
+        <igx-card-content>
+          <div class="column-layout upcoming-sessions-content">
+            <h3 class="content">
+              5
+            </h3>
+            <div class="row-layout upcoming-sessions-growth">
+              <p class="ig-typography__subtitle-2 upcoming-sessions-growth-rate">
+                +1
+              </p>
+              <p class="ig-typography__body-2 content">
+                new this week
+              </p>
+            </div>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="upcoming-sessions-card">
+        <igx-card-header>
+          <div igxCardThumbnail>
+            <igx-avatar shape="circle" class="completed-courses-avatar completed-courses-avatar_1">
+              <igx-icon class="icon_1">
+                school
+              </igx-icon>
+            </igx-avatar>
+          </div>
+          <h3 igxCardHeaderTitle>
+            Completed Courses
+          </h3>
+          <h5 igxCardHeaderSubtitle>
+        </h5>
+        </igx-card-header>
+        <igx-card-content>
+          <div class="column-layout upcoming-sessions-content">
+            <h3 class="content">
+              12
+            </h3>
+            <div class="row-layout completed-courses-growth">
+              <p class="ig-typography__subtitle-2 upcoming-sessions-growth-rate">
+                +3
+              </p>
+              <p class="ig-typography__body-2 content">
+                finished last month
+              </p>
+            </div>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="upcoming-sessions-card">
+        <igx-card-header>
+          <div igxCardThumbnail>
+            <igx-avatar shape="circle" class="pending-quizzes-avatar pending-quizzes-avatar_1">
+              <igx-icon class="icon_2">
+                quiz
+              </igx-icon>
+            </igx-avatar>
+          </div>
+          <h3 igxCardHeaderTitle>
+            Pending Quizzes
+          </h3>
+          <h5 igxCardHeaderSubtitle>
+        </h5>
+        </igx-card-header>
+        <igx-card-content>
+          <div class="column-layout upcoming-sessions-content">
+            <h3 class="content">
+              3
+            </h3>
+            <div class="row-layout completed-courses-growth">
+              <p class="ig-typography__subtitle-2 pending-quizzes-growth-rate">
+                -1
+              </p>
+              <p class="ig-typography__body-2 content">
+                overdue
+              </p>
+            </div>
+          </div>
+        </igx-card-content>
+      </igx-card>
+      <igx-card class="upcoming-sessions-card">
+        <igx-card-header>
+          <div igxCardThumbnail>
+            <igx-avatar shape="circle" class="drive-storage-avatar drive-storage-avatar_1">
+              <igx-icon class="icon_3">
+                folder
+              </igx-icon>
+            </igx-avatar>
+          </div>
+          <h3 igxCardHeaderTitle>
+            Drive Storage
+          </h3>
+          <h5 igxCardHeaderSubtitle>
+        </h5>
+        </igx-card-header>
+        <igx-card-content>
+          <div class="column-layout upcoming-sessions-content">
+            <h3 class="content">
+              75%
+            </h3>
+            <div class="row-layout completed-courses-growth">
+              <p class="ig-typography__subtitle-2 pending-quizzes-growth-rate">
+                15GB
+              </p>
+              <p class="ig-typography__body-2 content">
+                used
+              </p>
+            </div>
+          </div>
+        </igx-card-content>
+      </igx-card>
+    </div>
+    <div class="row-layout dashboard-statistics-row">
+      <div class="column-layout dashboard-stats-left-column">
+        <div class="row-layout dashboard-stats-charts-row">
+          <div class="column-layout basic-dashboard-section-chart-1">
+            <div class="column-layout header-title-block-dashboard">
+              <h5 class="content">
+                Course Progress
+              </h5>
+              <p class="ig-typography__body-2 content">
+                Overview of your progress in active courses.
+              </p>
+            </div>
+            <igx-category-chart [dataSource]="financialBoxOfficeRevenue" chartType="column" chartTitle="Course Completion" xAxisTitle="Course" yAxisTitle="Percentage" computedPlotAreaMarginMode="series" class="course-progress-chart"></igx-category-chart>
+          </div>
+          <div class="column-layout basic-dashboard-section-chart-1">
+            <div class="column-layout header-title-block-dashboard">
+              <h5 class="content">
+                Quiz Performance
+              </h5>
+              <p class="ig-typography__body-2 content">
+                Your average scores across different quizzes.
+              </p>
+            </div>
+            <igx-category-chart [dataSource]="financialBoxOfficeRevenue" chartType="line" chartTitle="Quiz Scores" xAxisTitle="Quiz" yAxisTitle="Score" computedPlotAreaMarginMode="series" class="course-progress-chart"></igx-category-chart>
+          </div>
+        </div>
+        <div class="column-layout basic-dashboard-section-grid">
+          <div class="column-layout header-title-block-dashboard">
+            <h5 class="content">
+              Recent Activity
+            </h5>
+            <p class="ig-typography__body-2 content">
+              Your latest interactions and achievements.
+            </p>
+          </div>
+          <igx-grid [data]="activityDataSourceActivities" primaryKey="activity_type" [allowFiltering]="true" filterMode="excelStyleFilter" class="recent-activity-grid">
+            <igx-column field="activity_type" header="Activity Type" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+            <igx-column field="course" header="Course" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+            <igx-column field="date" header="Date" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+          </igx-grid>
+        </div>
+      </div>
+      <div class="column-layout dashboard-stats-right-column">
+        <div class="column-layout basic-dashboard-section-list-1">
+          <div class="column-layout header-title-block-dashboard">
+            <h5 class="content">
+              Notifications
+            </h5>
+            <p class="ig-typography__body-2 content">
+              Important updates and alerts.
+            </p>
+          </div>
+          <igx-list class="notifications-list">
+            <igx-list-item [selected]="this.notificationsListSelectedItem != null && this.notificationsListSelectedItem === '0'" (click)="notificationsListSelectedItem = '0'">
+              <span igxListThumbnail>
+                <igx-avatar shape="circle" class="notification-avatar-1 notification-avatar-1_1">
+                  <igx-icon class="icon_4">
+                    notifications
+                  </igx-icon>
+                </igx-avatar>
+              </span>
+              <span igxListLineTitle>Upcoming Session</span>
+              <span igxListLineSubTitle>Your math session is tomorrow.</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.notificationsListSelectedItem != null && this.notificationsListSelectedItem === '1'" (click)="notificationsListSelectedItem = '1'">
+              <span igxListThumbnail>
+                <igx-avatar shape="circle" class="notification-avatar-1 notification-avatar-1_2">
+                  <igx-icon class="icon_4">
+                    quiz
+                  </igx-icon>
+                </igx-avatar>
+              </span>
+              <span igxListLineTitle>Quiz Results</span>
+              <span igxListLineSubTitle>Quiz 1 results are out.</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.notificationsListSelectedItem != null && this.notificationsListSelectedItem === '2'" (click)="notificationsListSelectedItem = '2'">
+              <span igxListThumbnail>
+                <igx-avatar shape="circle" class="notification-avatar-1 notification-avatar-1_3">
+                  <igx-icon class="icon_4">
+                    folder
+                  </igx-icon>
+                </igx-avatar>
+              </span>
+              <span igxListLineTitle>New Course Material</span>
+              <span igxListLineSubTitle>New course material uploaded to Drive.</span>
+            </igx-list-item>
+          </igx-list>
+        </div>
+        <div class="column-layout basic-dashboard-section-list-1">
+          <div class="column-layout header-title-block-dashboard">
+            <h5 class="content">
+              Quick Links
+            </h5>
+            <p class="ig-typography__body-2 content">
+              Access frequently used sections.
+            </p>
+          </div>
+          <igx-list class="notifications-list">
+            <igx-list-item [selected]="this.quickLinksListSelectedItem != null && this.quickLinksListSelectedItem === '0'" (click)="quickLinksListSelectedItem = '0'">
+              <span igxListThumbnail>
+                <igx-avatar shape="circle" class="notification-avatar-1 notification-avatar-1_4">
+                  <igx-icon class="icon_4">
+                    event
+                  </igx-icon>
+                </igx-avatar>
+              </span>
+              <span igxListLineTitle>My Sessions</span>
+              <span igxListLineSubTitle>View your scheduled sessions.</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.quickLinksListSelectedItem != null && this.quickLinksListSelectedItem === '1'" (click)="quickLinksListSelectedItem = '1'">
+              <span igxListThumbnail>
+                <igx-avatar shape="circle" class="notification-avatar-1 notification-avatar-1_5">
+                  <igx-icon class="icon_4">
+                    school
+                  </igx-icon>
+                </igx-avatar>
+              </span>
+              <span igxListLineTitle>Course Catalog</span>
+              <span igxListLineSubTitle>Browse and enroll in courses.</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.quickLinksListSelectedItem != null && this.quickLinksListSelectedItem === '2'" (click)="quickLinksListSelectedItem = '2'">
+              <span igxListThumbnail>
+                <igx-avatar shape="circle" class="notification-avatar-1 notification-avatar-1_6">
+                  <igx-icon class="icon_4">
+                    folder
+                  </igx-icon>
+                </igx-avatar>
+              </span>
+              <span igxListLineTitle>My Drive</span>
+              <span igxListLineSubTitle>Access shared documents.</span>
+            </igx-list-item>
+          </igx-list>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

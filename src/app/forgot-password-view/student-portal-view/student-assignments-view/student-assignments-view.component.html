@@ -1,0 +1,55 @@
+<div class="row-layout student-assignments-container">
+  <div class="column-layout student-assignments-column">
+    <div class="column-layout student-assignments-header">
+      <h3 class="content">
+        My Assignments
+      </h3>
+      <p class="content">
+        View and submit your assignments.
+      </p>
+    </div>
+    <igx-input-group type="box" class="student-assignments-search-input">
+      <igx-prefix>
+        <igx-icon class="student-assignments-search-icon">
+          search
+        </igx-icon>
+      </igx-prefix>
+      <input type="text" [(ngModel)]="value" placeholder="Search assignments..." igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+    <igx-list class="student-assignments-list">
+      <igx-list-item [selected]="this.studentAssignmentsListSelectedItem != null && this.studentAssignmentsListSelectedItem === '0'" (click)="studentAssignmentsListSelectedItem = '0'">
+        <span igxListThumbnail>
+          <igx-avatar shape="circle" class="student-assignment-avatar-1">
+            <igx-icon>
+              assignment
+            </igx-icon>
+          </igx-avatar>
+        </span>
+        <span igxListLineTitle>Algebra Homework 1</span>
+        <span igxListLineSubTitle>Due: Dec 5, 2023</span>
+        <span igxListAction>
+          <igx-icon class="student-assignments-search-icon">
+            play_arrow
+          </igx-icon>
+        </span>
+      </igx-list-item>
+      <igx-list-item [selected]="this.studentAssignmentsListSelectedItem != null && this.studentAssignmentsListSelectedItem === '1'" (click)="studentAssignmentsListSelectedItem = '1'">
+        <span igxListThumbnail>
+          <igx-avatar shape="circle" class="student-assignment-avatar-1">
+            <igx-icon>
+              science
+            </igx-icon>
+          </igx-avatar>
+        </span>
+        <span igxListLineTitle>Physics Lab Report</span>
+        <span igxListLineSubTitle>Due: Dec 10, 2023</span>
+        <span igxListAction>
+          <igx-icon class="student-assignments-search-icon">
+            play_arrow
+          </igx-icon>
+        </span>
+      </igx-list-item>
+    </igx-list>
+  </div>
+</div>

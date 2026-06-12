@@ -1,0 +1,67 @@
+<div class="row-layout students-management-row">
+  <div class="column-layout students-management-column">
+    <div class="row-layout students-header-buttons">
+      <div class="column-layout students-header-text">
+        <h3 class="content">
+          Student Management
+        </h3>
+        <p class="content">
+          Manage your students and their progress.
+        </p>
+      </div>
+      <div class="row-layout students-action-buttons">
+        <button igxButton="contained" type="button" class="add-student-button">
+          <igx-icon>
+            person_add
+          </igx-icon>
+          <span>Add New Student</span>
+        </button>
+        <button igxButton="outlined" type="button" class="add-student-button">
+          Export Students
+        </button>
+      </div>
+    </div>
+    <div class="row-layout students-filter-search">
+      <igx-input-group type="search" class="students-search-input">
+        <igx-prefix>
+          <igx-icon class="students-search-icon">
+            search
+          </igx-icon>
+        </igx-prefix>
+        <input type="search" [(ngModel)]="value" placeholder="Search students..." igxInput />
+        <label igxLabel>Search</label>
+      </igx-input-group>
+      <div class="row-layout students-filter-dropdowns">
+        <igx-select type="box" placeholder="Filter by course" class="filter-student-course">
+          <igx-select-item value="all">
+            All Courses
+          </igx-select-item>
+          <igx-select-item value="math">
+            Mathematics
+          </igx-select-item>
+          <igx-select-item value="science">
+            Science
+          </igx-select-item>
+        </igx-select>
+        <igx-select type="box" placeholder="Filter by status" class="filter-student-course">
+          <igx-select-item value="all">
+            All Statuses
+          </igx-select-item>
+          <igx-select-item value="active">
+            Active
+          </igx-select-item>
+          <igx-select-item value="inactive">
+            Inactive
+          </igx-select-item>
+        </igx-select>
+      </div>
+    </div>
+    <igx-grid [data]="studentsStudents" primaryKey="student_id" [allowFiltering]="true" filterMode="excelStyleFilter" class="students-grid">
+      <igx-column field="student_id" header="Student ID" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="name" header="Name" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="email" header="Email" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="course" header="Course" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="status" header="Status" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    </igx-grid>
+  </div>
+</div>

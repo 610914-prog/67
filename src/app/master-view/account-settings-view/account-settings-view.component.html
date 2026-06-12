@@ -1,0 +1,104 @@
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="account-settings-navigation-drawer">
+  <ng-template igxDrawer>
+    <div igxDrawerItem>
+      <span>Account Settings</span>
+    </div>
+    <div igxDrawerItem>
+      <span>MeritHub Classroom</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Feedback &amp; Report</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Login/Register Page</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Organization Settings</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Online Payments</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout account-settings-content">
+  <div class="row-layout account-settings-header">
+    <div class="column-layout account-settings-text-column">
+      <h3 class="content">
+        Account Settings
+      </h3>
+      <p class="content">
+        Manage your account preferences and settings.
+      </p>
+    </div>
+    <div class="row-layout account-settings-buttons-row">
+      <button igxButton="contained" type="button" class="add-organization-settings-button">
+        <igx-icon>
+          add
+        </igx-icon>
+        <span>+ Add an Organization</span>
+      </button>
+    </div>
+  </div>
+  <div class="account-settings-options">
+    <div class="column-layout setting-instructor-payroll">
+      <button igxIconButton="flat" class="instructor-payroll-icon">
+        <igx-icon>
+          payments
+        </igx-icon>
+      </button>
+      <p class="content">
+        Instructor Payroll
+      </p>
+    </div>
+    <div class="column-layout setting-instructor-payroll">
+      <button igxIconButton="flat" class="instructor-payroll-icon">
+        <igx-icon>
+          credit_score
+        </igx-icon>
+      </button>
+      <p class="content">
+        Learner Credits
+      </p>
+    </div>
+    <div class="column-layout setting-instructor-payroll">
+      <button igxIconButton="flat" class="instructor-payroll-icon">
+        <igx-icon>
+          currency_rupee
+        </igx-icon>
+      </button>
+      <p class="content">
+        Session Pricing
+      </p>
+    </div>
+    <div class="column-layout setting-instructor-payroll">
+      <button igxIconButton="flat" class="instructor-payroll-icon">
+        <igx-icon>
+          payment
+        </igx-icon>
+      </button>
+      <p class="content">
+        Online Payments
+      </p>
+    </div>
+    <div class="column-layout setting-instructor-payroll">
+      <button igxIconButton="flat" class="instructor-payroll-icon">
+        <igx-icon>
+          notifications
+        </igx-icon>
+      </button>
+      <p class="content">
+        Notifications
+      </p>
+    </div>
+    <div class="column-layout setting-instructor-payroll">
+      <button igxIconButton="flat" class="instructor-payroll-icon">
+        <igx-icon>
+          extension
+        </igx-icon>
+      </button>
+      <p class="content">
+        Integrations
+      </p>
+    </div>
+  </div>
+</div>

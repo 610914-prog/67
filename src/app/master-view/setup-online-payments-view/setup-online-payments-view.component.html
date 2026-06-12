@@ -1,0 +1,87 @@
+<div class="column-layout setup-payments-container">
+  <div class="column-layout online-payments-section">
+    <div class="column-layout online-payments-header">
+      <h3 class="content">
+        Online Payments
+      </h3>
+      <p class="content">
+        Manage payment methods and integrations for your online classes.
+      </p>
+    </div>
+    <div class="column-layout payment-gateways-section">
+      <p class="ig-typography__subtitle-1 content">
+        Payment Gateways
+      </p>
+      <igx-card class="pay-pal-card">
+        <igx-card-header>
+          <div igxCardThumbnail>
+            <igx-avatar shape="circle">
+              <igx-icon>
+                payments
+              </igx-icon>
+            </igx-avatar>
+          </div>
+          <h3 igxCardHeaderTitle>
+            PayPal Integration
+          </h3>
+          <h5 igxCardHeaderSubtitle>
+            Accept payments via PayPal
+          </h5>
+        </igx-card-header>
+        <igx-card-content>
+          <div class="column-layout pay-pal-card-content">
+            <igx-input-group type="box" #payPalIDInput class="pay-pal-id-input">
+              <input type="text" [(ngModel)]="value" disabled="true" igxInput />
+              <label igxLabel>PayPal ID</label>
+            </igx-input-group>
+          </div>
+        </igx-card-content>
+        <igx-card-actions>
+          <ng-container igxStart>
+            <button igxButton="contained" type="button" class="connect-pay-pal-button">
+              Update ID
+            </button>
+          </ng-container>
+          <ng-container igxEnd></ng-container>
+        </igx-card-actions>
+      </igx-card>
+      <igx-card class="pay-pal-card">
+        <igx-card-header>
+          <div igxCardThumbnail>
+            <igx-avatar shape="circle">
+              <igx-icon>
+                payments
+              </igx-icon>
+            </igx-avatar>
+          </div>
+          <h3 igxCardHeaderTitle>
+            Stripe Integration
+          </h3>
+          <h5 igxCardHeaderSubtitle>
+            Accept payments via Stripe
+          </h5>
+        </igx-card-header>
+        <igx-card-actions>
+          <ng-container igxStart>
+            <button igxButton="contained" type="button" class="connect-pay-pal-button">
+              Connect
+            </button>
+          </ng-container>
+          <ng-container igxEnd></ng-container>
+        </igx-card-actions>
+      </igx-card>
+    </div>
+    <div class="column-layout payment-gateways-section">
+      <p class="ig-typography__subtitle-1 content">
+        Payment History
+      </p>
+      <igx-grid [data]="paymentHistoryGetPaymentHistory" primaryKey="Date" [allowFiltering]="true" filterMode="excelStyleFilter" class="payment-history-grid">
+        <igx-column field="Date" header="Date" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+        <igx-column field="Amount" header="Amount" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+        <igx-column field="Status" header="Status" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+        <igx-column field="Method" header="Method" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+        <igx-column field="Transaction_ID" header="Transaction ID" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      </igx-grid>
+    </div>
+  </div>
+</div>

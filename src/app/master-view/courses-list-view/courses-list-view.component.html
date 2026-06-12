@@ -1,0 +1,103 @@
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="courses-list-navigation-drawer">
+  <ng-template igxDrawer>
+    <div igxDrawerItem>
+      <span>Admin Console</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Sessions</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Courses</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Calendar</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Drive</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Quizzes/Tests</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Communication</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout courses-list-content">
+  <h3 class="content">
+    Courses
+  </h3>
+  <div class="row-layout courses-filters">
+    <igx-select type="box" class="all-courses-select">
+      <igx-select-item value="all">
+        All Courses
+      </igx-select-item>
+      <igx-select-item value="my">
+        My Courses
+      </igx-select-item>
+      <label igxLabel>All Courses</label>
+    </igx-select>
+    <igx-select type="box" class="all-courses-select">
+      <igx-select-item value="all">
+        All Tags
+      </igx-select-item>
+      <igx-select-item value="math">
+        Math
+      </igx-select-item>
+      <label igxLabel>Tags</label>
+    </igx-select>
+    <igx-input-group type="box" class="courses-search-input">
+      <igx-prefix>
+        <igx-icon class="icon-dybz-1">
+          search
+        </igx-icon>
+      </igx-prefix>
+      <input type="text" [(ngModel)]="value" placeholder="Search courses..." igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+  </div>
+  <igx-tabs class="courses-list-tabs">
+    <igx-tab-item class="courses-list-tab-active">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>Active</span>
+      </igx-tab-header>
+    </igx-tab-item>
+    <igx-tab-item class="courses-list-tab-active">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>Archived</span>
+      </igx-tab-header>
+    </igx-tab-item>
+    <igx-tab-item class="courses-list-tab-active">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>Assignments</span>
+      </igx-tab-header>
+    </igx-tab-item>
+  </igx-tabs>
+  <igx-card class="course-card">
+    <igx-card-header>
+      <div igxCardThumbnail>
+        <img src="https://picsum.photos/50/50" alt="" class="course-image" />
+      </div>
+      <h3 igxCardHeaderTitle>
+        Title goes here...
+      </h3>
+      <h5 igxCardHeaderSubtitle>
+        Subtitle goes here...
+      </h5>
+    </igx-card-header>
+    <igx-card-content>
+      <div class="column-layout course-details">
+        <h5 class="content">
+          Advanced Calculus
+        </h5>
+        <p class="content">
+          Instructor: Dr. Emily White
+        </p>
+      </div>
+    </igx-card-content>
+    <igx-card-actions>
+      <ng-container igxStart></ng-container>
+      <ng-container igxEnd></ng-container>
+    </igx-card-actions>
+  </igx-card>
+</div>

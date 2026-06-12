@@ -1,0 +1,59 @@
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="learner-communication-navigation-drawer">
+  <ng-template igxDrawer>
+    <igx-input-group type="box" class="learner-communication-search-channels">
+      <igx-prefix>
+        <igx-icon class="icon-5yg-9gg">
+          search
+        </igx-icon>
+      </igx-prefix>
+      <input type="text" [(ngModel)]="value" placeholder="Search channels..." igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+    <div igxDrawerItem>
+      <span>General Discussion</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Math Tutoring</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Science Club</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout learner-communication-content">
+  <h3 class="learner-communication-view-title">
+    General Discussion
+  </h3>
+  <igx-tabs class="learner-communication-tabs">
+    <igx-tab-item class="learner-communication-tab-discussion">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>Discussion</span>
+      </igx-tab-header>
+    </igx-tab-item>
+    <igx-tab-item class="learner-communication-tab-discussion">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>People</span>
+      </igx-tab-header>
+    </igx-tab-item>
+  </igx-tabs>
+  <div class="column-layout learner-discussion-messages">
+    <p class="learner-message-1">
+      **John Doe:** Hello everyone! How are you?
+    </p>
+    <p class="learner-message-2">
+      **You:** I'm great, thanks!
+    </p>
+    <p class="learner-message-1">
+      **Jane Smith:** Doing well!
+    </p>
+  </div>
+  <igx-input-group type="box" class="learner-communication-search-channels">
+    <igx-suffix>
+      <igx-icon class="icon-5yg-9gg">
+        send
+      </igx-icon>
+    </igx-suffix>
+    <input type="text" [(ngModel)]="value1" placeholder="Type your message here..." igxInput />
+    <label igxLabel>Label</label>
+  </igx-input-group>
+</div>

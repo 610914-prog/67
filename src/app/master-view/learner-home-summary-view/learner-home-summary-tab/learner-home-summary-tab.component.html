@@ -1,0 +1,216 @@
+<div class="row-layout learner-summary-header">
+  <igx-icon class="learner-summary-back-arrow">
+    arrow_back
+  </igx-icon>
+  <igx-icon class="learner-summary-back-arrow">
+    refresh
+  </igx-icon>
+  <igx-input-group type="box" class="learner-summary-session-search">
+    <igx-prefix>
+      <igx-icon class="learner-summary-back-arrow">
+        search
+      </igx-icon>
+    </igx-prefix>
+    <input type="text" [(ngModel)]="value" placeholder="Enter session title" igxInput />
+    <label igxLabel>Label</label>
+  </igx-input-group>
+</div>
+<igx-tabs class="learner-summary-sessions-tabs">
+  <igx-tab-item class="learner-summary-sessions-tab-upcoming">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Upcoming</span>
+    </igx-tab-header>
+  </igx-tab-item>
+  <igx-tab-item class="learner-summary-sessions-tab-upcoming">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Past</span>
+    </igx-tab-header>
+  </igx-tab-item>
+  <igx-tab-item class="learner-summary-sessions-tab-upcoming">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Summary</span>
+    </igx-tab-header>
+  </igx-tab-item>
+  <igx-tab-item class="learner-summary-sessions-tab-upcoming">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Book a Session</span>
+    </igx-tab-header>
+  </igx-tab-item>
+</igx-tabs>
+<div class="column-layout my-credits-section">
+  <h4 class="my-credits-title">
+    My Credits
+  </h4>
+  <button igxButton="contained" type="button" class="buy-credits-button">
+    Buy Credits
+  </button>
+  <igx-grid [data]="northwindEmployees" primaryKey="employeeID" [allowFiltering]="true" filterMode="excelStyleFilter" class="my-credits-grid">
+    <igx-column field="serviceName" header="Service Name" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="allocated" header="Allocated" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="remaining" header="Remaining" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+  </igx-grid>
+</div>
+<div class="column-layout my-credits-section">
+  <h4 class="my-credits-title">
+    Attended sessions
+  </h4>
+  <div class="row-layout attended-sessions-filters">
+    <igx-date-picker type="border" class="filter-date-from">
+      <label igxLabel>From</label>
+    </igx-date-picker>
+    <igx-date-picker type="border" class="filter-date-from">
+      <label igxLabel>To</label>
+    </igx-date-picker>
+    <button igxButton="contained" type="button" class="apply-filter-button">
+      Apply Filter
+    </button>
+    <button igxButton="outlined" type="button" class="apply-filter-button">
+      Download Report
+    </button>
+  </div>
+  <div class="summary-stats-grid">
+    <igx-card class="stat-total-attended">
+      <igx-card-header>
+        <h3 igxCardHeaderTitle>
+          Total Attended
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          10
+        </h5>
+      </igx-card-header>
+      <igx-card-actions>
+        <ng-container igxStart>
+          <button igxButton="flat" type="button" class="buy-credits-button">
+            Button
+          </button>
+        </ng-container>
+        <ng-container igxEnd>
+          <button igxIconButton="flat">
+            <igx-icon>
+              favorite
+            </igx-icon>
+          </button>
+          <button igxIconButton="flat">
+            <igx-icon>
+              bookmark
+            </igx-icon>
+          </button>
+          <button igxIconButton="flat">
+            <igx-icon>
+              share
+            </igx-icon>
+          </button>
+        </ng-container>
+      </igx-card-actions>
+    </igx-card>
+    <igx-card class="stat-total-attended">
+      <igx-card-header>
+        <h3 igxCardHeaderTitle>
+          Absent
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          2
+        </h5>
+      </igx-card-header>
+      <igx-card-actions>
+        <ng-container igxStart>
+          <button igxButton="flat" type="button" class="buy-credits-button">
+            Button
+          </button>
+        </ng-container>
+        <ng-container igxEnd>
+          <button igxIconButton="flat">
+            <igx-icon>
+              favorite
+            </igx-icon>
+          </button>
+          <button igxIconButton="flat">
+            <igx-icon>
+              bookmark
+            </igx-icon>
+          </button>
+          <button igxIconButton="flat">
+            <igx-icon>
+              share
+            </igx-icon>
+          </button>
+        </ng-container>
+      </igx-card-actions>
+    </igx-card>
+    <igx-card class="stat-total-attended">
+      <igx-card-header>
+        <h3 igxCardHeaderTitle>
+          Cancelled
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          1
+        </h5>
+      </igx-card-header>
+      <igx-card-actions>
+        <ng-container igxStart>
+          <button igxButton="flat" type="button" class="buy-credits-button">
+            Button
+          </button>
+        </ng-container>
+        <ng-container igxEnd>
+          <button igxIconButton="flat">
+            <igx-icon>
+              favorite
+            </igx-icon>
+          </button>
+          <button igxIconButton="flat">
+            <igx-icon>
+              bookmark
+            </igx-icon>
+          </button>
+          <button igxIconButton="flat">
+            <igx-icon>
+              share
+            </igx-icon>
+          </button>
+        </ng-container>
+      </igx-card-actions>
+    </igx-card>
+    <igx-card class="stat-total-attended">
+      <igx-card-header>
+        <h3 igxCardHeaderTitle>
+          Total Time
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          12 hrs
+        </h5>
+      </igx-card-header>
+      <igx-card-actions>
+        <ng-container igxStart>
+          <button igxButton="flat" type="button" class="buy-credits-button">
+            Button
+          </button>
+        </ng-container>
+        <ng-container igxEnd>
+          <button igxIconButton="flat">
+            <igx-icon>
+              favorite
+            </igx-icon>
+          </button>
+          <button igxIconButton="flat">
+            <igx-icon>
+              bookmark
+            </igx-icon>
+          </button>
+          <button igxIconButton="flat">
+            <igx-icon>
+              share
+            </igx-icon>
+          </button>
+        </ng-container>
+      </igx-card-actions>
+    </igx-card>
+  </div>
+  <igx-grid [data]="northwindEmployees" primaryKey="employeeID" [allowFiltering]="true" filterMode="excelStyleFilter" class="my-credits-grid">
+    <igx-column field="session" header="Session" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="dateTime" header="Date/Time" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="joinTime" header="Join Time" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="leaveTime" header="Leave Time" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="totalTime" header="Total Time" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+  </igx-grid>
+</div>

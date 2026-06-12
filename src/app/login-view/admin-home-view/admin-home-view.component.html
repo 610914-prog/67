@@ -1,0 +1,90 @@
+<igx-navbar class="admin-nav-bar">
+  <igx-navbar-action>
+    <button igxIconButton="flat" [igxToggleAction]="adminNavDrawer">
+      <igx-icon>
+        menu
+      </igx-icon>
+    </button>
+  </igx-navbar-action>
+  <igx-navbar-title class="navbar-content">
+    <h6 class="h6">
+      Admin Dashboard
+    </h6>
+  </igx-navbar-title>
+  <button igxIconButton="flat">
+    <igx-icon>
+      search
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      favorite
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      more_vert
+    </igx-icon>
+  </button>
+</igx-navbar>
+<div class="row-layout admin-horizontal-group">
+  <igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" #adminNavDrawer class="admin-nav-drawer">
+    <ng-template igxDrawer>
+      <div igxDrawerItem [active]="isActive(`/login-view/admin-home-view/dashboard-view`)" [routerLink]="[`/login-view/admin-home-view/dashboard-view`]">
+        <span>Dashboard</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/login-view/admin-home-view/sessions-view`)" [routerLink]="[`/login-view/admin-home-view/sessions-view`]">
+        <span>Sessions</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/login-view/admin-home-view/courses-view`)" [routerLink]="[`/login-view/admin-home-view/courses-view`]">
+        <span>Courses</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/login-view/admin-home-view/calendar-view-2`)" [routerLink]="[`/login-view/admin-home-view/calendar-view-2`]">
+        <span>Calendar</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/login-view/admin-home-view/drive-view-2`)" [routerLink]="[`/login-view/admin-home-view/drive-view-2`]">
+        <span>Drive</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/login-view/admin-home-view/quizzes-tests-view-2`)" [routerLink]="[`/login-view/admin-home-view/quizzes-tests-view-2`]">
+        <span>Quizzes</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/login-view/admin-home-view/communication-view-2`)" [routerLink]="[`/login-view/admin-home-view/communication-view-2`]">
+        <span>Communication</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Add User</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/login-view/admin-home-view/invoice-view`)" [routerLink]="[`/login-view/admin-home-view/invoice-view`]">
+        <span>Invoice</span>
+      </div>
+      <igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="admin-dashboard-navigation-drawer">
+        <ng-template igxDrawer>
+          <div igxDrawerItem>
+            <span>Dashboard</span>
+          </div>
+        </ng-template>
+      </igx-nav-drawer>
+      <div igxDrawerItem>
+        <span>Create Invoice</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Online Payments</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Teachers Payroll</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Student Session Credit</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Live Class Server Monitor</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Live Class</span>
+      </div>
+    </ng-template>
+  </igx-nav-drawer>
+  <div class="admin-page-container">
+    <router-outlet></router-outlet>
+  </div>
+</div>

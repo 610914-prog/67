@@ -1,0 +1,73 @@
+:host {
+  height: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+}
+.learner-communication-navigation-drawer {
+  min-width: min-content;
+  min-height: 0;
+  max-width: 320px;
+  flex-shrink: 0;
+}
+.learner-communication-search-channels {
+  height: max-content;
+  min-width: min-content;
+}
+.icon-5yg-9gg {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+}
+.learner-communication-view-title {
+  height: max-content;
+  min-width: min-content;
+}
+.learner-message-1 {
+  height: max-content;
+  min-width: min-content;
+  align-self: start;
+}
+.learner-message-2 {
+  height: max-content;
+  min-width: min-content;
+  align-self: end;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.learner-communication-content {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.learner-communication-tabs {
+  height: max-content;
+  min-width: 0;
+  min-height: 0;
+}
+.learner-communication-tab-discussion {
+  min-width: 100%;
+}
+.learner-discussion-messages {
+  justify-content: flex-end;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}

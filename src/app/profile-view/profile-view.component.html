@@ -1,0 +1,21 @@
+<div class="column-layout profile-container">
+  <h3 class="profile-title">
+    My Profile
+  </h3>
+  <img src="/assets/a-profile-picture-for-a-studen-e12106f924d0.png" alt="" class="profile-avatar" />
+  <igx-input-group type="box" class="user-input">
+    <input type="text" [(ngModel)]="value" igxInput />
+    <label igxLabel>Name</label>
+  </igx-input-group>
+  <igx-input-group type="border" class="user-input">
+    <input type="text" [(ngModel)]="value1" igxInput />
+    <label igxLabel>Email</label>
+  </igx-input-group>
+  <igx-input-group type="box" class="user-input">
+    <label igxLabel>Bio</label>
+    <textarea [(ngModel)]="value2" igxInput></textarea>
+  </igx-input-group>
+  <button igxButton="contained" type="button" class="save-profile-button">
+    Save Profile
+  </button>
+</div>

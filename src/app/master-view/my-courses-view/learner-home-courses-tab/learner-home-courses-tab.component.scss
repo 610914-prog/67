@@ -1,0 +1,53 @@
+:host {
+  height: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+}
+.content {
+  height: max-content;
+  min-width: min-content;
+}
+.icon-won-6ls {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+}
+.no-active-courses-icon {
+  --size: 48px;
+  font-size: 48px;
+  width: 48px;
+  height: 48px;
+}
+.learner-courses-search {
+  height: max-content;
+  min-width: min-content;
+}
+.learner-courses-tabs {
+  height: max-content;
+  min-width: 0;
+  min-height: 0;
+}
+.learner-courses-tab-my-courses {
+  min-width: 100%;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.no-active-courses-message {
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}

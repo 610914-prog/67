@@ -1,0 +1,29 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+}
+.teacher-students-title {
+  height: max-content;
+  min-width: min-content;
+}
+.icon-9c-4ajp {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+}
+.avatar-m-2ov-9a {
+  --ig-size: var(--ig-size-small);
+}
+.teacher-students-search {
+  height: max-content;
+  min-width: min-content;
+}
+.teacher-students-list {
+  height: max-content;
+}

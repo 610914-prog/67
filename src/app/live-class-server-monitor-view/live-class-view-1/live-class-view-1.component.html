@@ -1,0 +1,105 @@
+<div class="column-layout live-class-container">
+  <h3 class="content">
+    Live Class: Algebra Session
+  </h3>
+  <div class="row-layout class-controls">
+    <button igxButton="contained" type="button" class="start-recording-button">
+      <igx-icon>
+        videocam
+      </igx-icon>
+      <span>Start Recording</span>
+    </button>
+    <button igxButton="outlined" type="button" class="start-recording-button">
+      <igx-icon>
+        whiteboard
+      </igx-icon>
+      <span>Open Whiteboard</span>
+    </button>
+    <button igxButton="outlined" type="button" class="start-recording-button">
+      <igx-icon>
+        screen_share
+      </igx-icon>
+      <span>Share Screen</span>
+    </button>
+    <p class="content">
+      00:00:00
+    </p>
+  </div>
+  <div class="row-layout live-class-timer-and-chat-container">
+    <div class="row-layout session-timer-container">
+      <igx-icon class="timer-icon">
+        timer
+      </igx-icon>
+      <p class="content">
+        00:00:00
+      </p>
+    </div>
+    <div class="row-layout chat-and-raise-hand-container">
+      <button igxIconButton="flat" class="open-chat-button">
+        <igx-icon>
+          chat
+        </igx-icon>
+      </button>
+      <button igxButton="outlined" type="button" class="start-recording-button">
+        <igx-icon>
+          hand_raised
+        </igx-icon>
+        <span>Raise Hand</span>
+      </button>
+    </div>
+  </div>
+  <div class="row-layout live-class-timer-and-chat-container">
+    <div class="row-layout session-timer-container">
+      <igx-icon class="timer-icon">
+        timer
+      </igx-icon>
+      <p class="content">
+        00:00:00
+      </p>
+    </div>
+    <div class="row-layout chat-and-raise-hand-container">
+      <button igxIconButton="flat" class="open-chat-button">
+        <igx-icon>
+          chat
+        </igx-icon>
+      </button>
+      <button igxButton="outlined" type="button" class="start-recording-button">
+        <igx-icon>
+          hand_raised
+        </igx-icon>
+        <span>Raise Hand</span>
+      </button>
+    </div>
+  </div>
+  <div class="unsupported">
+    Unsupported component
+  </div>
+  <div class="column-layout chat-and-raise-hand-section">
+    <p class="ig-typography__subtitle-1 content">
+      Live Chat
+    </p>
+    <div class="column-layout chat-messages-container">
+      <p class="content">
+        John Doe: Hello!
+      </p>
+      <p class="content">
+        You: Hi there!
+      </p>
+    </div>
+    <igx-input-group type="box" class="chat-input">
+      <igx-suffix>
+        <igx-icon class="timer-icon">
+          send
+        </igx-icon>
+      </igx-suffix>
+      <input type="text" [(ngModel)]="value" placeholder="Type your message..." igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+    <button igxButton="outlined" type="button" class="raise-hand-button">
+      <igx-icon>
+        waving_hand
+      </igx-icon>
+      <span>Button</span>
+    </button>
+  </div>
+</div>

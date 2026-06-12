@@ -1,0 +1,53 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+}
+.student-courses-title {
+  height: max-content;
+  min-width: min-content;
+}
+.icon-r-4ufy {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+}
+.image {
+  height: 100%;
+  min-height: 100%;
+  max-height: 100%;
+}
+.student-courses-search {
+  height: max-content;
+  min-width: min-content;
+}
+.button-cvoh-9x {
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}
+.row-layout {
+  display: flex;
+}
+.student-courses-list {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.student-course-card-1 {
+  height: max-content;
+  min-width: 320px;
+  max-width: 576px;
+  flex-grow: 1;
+  flex-basis: 0;
+}

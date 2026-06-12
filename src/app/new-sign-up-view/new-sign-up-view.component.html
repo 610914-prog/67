@@ -1,0 +1,58 @@
+<form class="column-layout signup-form">
+  <div class="column-layout signup-header">
+    <h4 class="content">
+      Create a New Account
+    </h4>
+    <h6 class="content">
+      Join VA Classes today!
+    </h6>
+  </div>
+  <div class="column-layout signup-credentials">
+    <igx-input-group type="border" class="signup-email-input">
+      <input type="email" [(ngModel)]="value" placeholder="Enter your email" required="true" igxInput #igxInput />
+      <label igxLabel>Email</label>
+      @if (igxInput.validity.valueMissing) {
+        <igx-hint>This field is required</igx-hint>
+      }
+    </igx-input-group>
+    <igx-input-group type="border" class="signup-email-input">
+      <input type="password" [(ngModel)]="value1" placeholder="Enter your password" required="true" igxInput #igxInput1 />
+      <label igxLabel>Password</label>
+      @if (igxInput1.validity.valueMissing) {
+        <igx-hint>This field is required</igx-hint>
+      }
+    </igx-input-group>
+    <igx-linear-bar [value]="0" [animationDuration]="500" textAlign="center" [textTop]="true" class="password-strength-indicator"></igx-linear-bar>
+    <igx-input-group type="border" class="signup-email-input">
+      <input type="password" [(ngModel)]="value2" placeholder="Confirm your password" required="true" igxInput #igxInput2 />
+      <label igxLabel>Confirm Password</label>
+      @if (igxInput2.validity.valueMissing) {
+        <igx-hint>This field is required</igx-hint>
+      }
+    </igx-input-group>
+    <igx-checkbox labelPosition="after" required="true" [(ngModel)]="checked" class="terms-and-conditions-checkbox">
+      I agree to the Terms and Conditions
+    </igx-checkbox>
+    <igx-checkbox labelPosition="after" [(ngModel)]="checked1" class="terms-and-conditions-checkbox">
+      I agree to the Terms and Conditions
+    </igx-checkbox>
+    <button igxButton="contained" disabled="true" type="submit" class="signup-button">
+      Sign Up
+    </button>
+    <div class="unsupported">
+      Unsupported component
+    </div>
+    <div class="unsupported">
+      Unsupported component
+    </div>
+  </div>
+  <div class="row-layout signup-footer">
+    <p class="ig-typography__body-2 content">
+      Already have an account?
+    </p>
+    <a href="#" class="ig-typography__body-2 signup-login-link">
+      Login
+    </a>
+  </div>
+</form>
+<img src="https://picsum.photos/seed/signup/800/600" alt="" class="signup-image" />

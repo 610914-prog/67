@@ -1,0 +1,83 @@
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="calendar-navigation-drawer">
+  <ng-template igxDrawer>
+    <div igxDrawerItem>
+      <span>Admin Console</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Sessions</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Courses</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Calendar</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Drive</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Quizzes/Tests</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Communication</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout calendar-content">
+  <div class="row-layout calendar-header">
+    <h3 class="calendar-view-title">
+      Calendar
+    </h3>
+    <igx-select type="box" class="my-calendar-select">
+      <igx-select-item value="all">
+        All Calendars
+      </igx-select-item>
+      <igx-select-item value="personal">
+        Personal
+      </igx-select-item>
+      <label igxLabel>My Calendar</label>
+    </igx-select>
+  </div>
+  <div class="row-layout calendar-controls">
+    <igx-buttongroup class="user-input">
+      <button igxButton>
+        Upcoming
+      </button>
+      <button igxButton>
+        Past
+      </button>
+      <button igxButton>
+        Availability
+      </button>
+    </igx-buttongroup>
+    <button igxButton="flat" type="button" class="today-button">
+      Today
+    </button>
+    <button igxIconButton="flat">
+      <igx-icon>
+        chevron_left
+      </igx-icon>
+    </button>
+    <button igxIconButton="flat">
+      <igx-icon>
+        chevron_right
+      </igx-icon>
+    </button>
+    <igx-select type="box" class="user-input">
+      <igx-select-item value="weekly">
+        Weekly
+      </igx-select-item>
+      <igx-select-item value="daily">
+        Daily
+      </igx-select-item>
+      <igx-select-item value="monthly">
+        Monthly
+      </igx-select-item>
+      <label igxLabel>View</label>
+    </igx-select>
+    <button igxButton="contained" type="button" class="today-button">
+      Share
+    </button>
+  </div>
+  <igx-calendar [hasHeader]="true" headerOrientation="horizontal" [value]="date" class="main-calendar"></igx-calendar>
+</div>

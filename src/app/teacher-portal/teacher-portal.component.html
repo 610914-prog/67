@@ -1,0 +1,43 @@
+<igx-navbar class="teacher-navbar">
+  <igx-navbar-action>
+    <button igxIconButton="flat" [igxToggleAction]="teacherNavDrawer" class="teacher-menu-button">
+      <igx-icon>
+        menu
+      </igx-icon>
+    </button>
+  </igx-navbar-action>
+  <igx-navbar-title class="navbar-content">
+    <h6 class="h6">
+      Teacher Portal
+    </h6>
+  </igx-navbar-title>
+  <button igxIconButton="flat" class="teacher-menu-button">
+    <igx-icon>
+      notifications
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat" class="teacher-menu-button">
+    <igx-icon>
+      account_circle
+    </igx-icon>
+  </button>
+</igx-navbar>
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" #teacherNavDrawer class="teacher-nav-drawer">
+  <ng-template igxDrawer>
+    <div igxDrawerItem [active]="isActive(`/teacher-dashboard-view`)" [routerLink]="[`/teacher-dashboard-view`]">
+      <span>Dashboard</span>
+    </div>
+    <div igxDrawerItem [active]="isActive(`/teacher-students-view`)" [routerLink]="[`/teacher-students-view`]">
+      <span>Students</span>
+    </div>
+    <div igxDrawerItem [active]="isActive(`/teacher-assignments-view-1`)" [routerLink]="[`/teacher-assignments-view-1`]">
+      <span>Assignments</span>
+    </div>
+    <div igxDrawerItem [active]="isActive(`/teacher-profile-view-1`)" [routerLink]="[`/teacher-profile-view-1`]">
+      <span>Profile</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout teacher-portal-view-container">
+  <router-outlet></router-outlet>
+</div>

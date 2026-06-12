@@ -1,0 +1,43 @@
+<h3 class="content">
+  Quizzes/Tests
+</h3>
+<div class="row-layout learner-quizzes-header">
+  <igx-input-group type="box" class="learner-quizzes-search-input">
+    <igx-prefix>
+      <igx-icon class="icon-e-7tfp-5">
+        search
+      </igx-icon>
+    </igx-prefix>
+    <input type="text" [(ngModel)]="value" placeholder="Search quizzes..." igxInput />
+    <label igxLabel>Label</label>
+  </igx-input-group>
+  <igx-select type="box" class="learner-quizzes-filter-select">
+    <igx-select-item value="all">
+      All
+    </igx-select-item>
+    <igx-select-item value="pending">
+      Pending
+    </igx-select-item>
+    <label igxLabel>Filter by</label>
+  </igx-select>
+</div>
+<igx-tabs class="learner-quizzes-tabs">
+  <igx-tab-item class="learner-quizzes-tab-quizzes">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Quizzes</span>
+    </igx-tab-header>
+  </igx-tab-item>
+  <igx-tab-item class="learner-quizzes-tab-quizzes">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Question Bank</span>
+    </igx-tab-header>
+  </igx-tab-item>
+</igx-tabs>
+<div class="column-layout learner-no-quizzes-message">
+  <igx-icon class="learner-no-quizzes-icon">
+    quiz_off
+  </igx-icon>
+  <p class="content">
+    You have not created any quiz/test yet.
+  </p>
+</div>

@@ -1,0 +1,44 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.live-class-server-monitor-container {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.content {
+  height: max-content;
+  min-width: min-content;
+}
+.live-class-activity-list {
+  height: max-content;
+}
+.live-class-whiteboard-data {
+  height: 200px;
+  min-width: min-content;
+  min-height: 200px;
+  max-height: 200px;
+}
+.live-class-recording-data {
+  height: 100px;
+  min-width: min-content;
+  min-height: 100px;
+  max-height: 100px;
+}

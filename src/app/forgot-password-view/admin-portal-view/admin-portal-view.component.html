@@ -1,0 +1,45 @@
+<igx-navbar class="admin-navbar">
+  <igx-navbar-action>
+    <button igxIconButton="flat" [igxToggleAction]="adminNavDrawer">
+      <igx-icon>
+        menu
+      </igx-icon>
+    </button>
+  </igx-navbar-action>
+  <igx-navbar-title class="navbar-content">
+    <h6 class="h6">
+      Admin Portal
+    </h6>
+  </igx-navbar-title>
+  <button igxIconButton="flat" class="admin-navbar-notifications">
+    <igx-icon>
+      notifications
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat" class="admin-navbar-notifications">
+    <igx-icon>
+      account_circle
+    </igx-icon>
+  </button>
+</igx-navbar>
+<div class="row-layout admin-portal-content">
+  <igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" #adminNavDrawer class="admin-nav-drawer">
+    <ng-template igxDrawer>
+      <div igxDrawerItem>
+        <span>Home</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Manage Students</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Manage Teachers</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Settings</span>
+      </div>
+    </ng-template>
+  </igx-nav-drawer>
+  <div class="admin-portal-view-container">
+    <router-outlet></router-outlet>
+  </div>
+</div>

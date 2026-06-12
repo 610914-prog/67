@@ -1,0 +1,3 @@
+export const Generate3ShoppingCartItemsForOnlineClasses: Record<string, any> = {
+  'ShoppingCartItemsType': [{"product_name":"Mastering Python Programming","price":49.99,"quantity":1,"image_prompt":"A sleek laptop screen displaying Python code with colorful syntax highlighting, a coffee cup beside the laptop, modern home office background"},{"product_name":"Digital Marketing Essentials","price":39.99,"quantity":2,"image_prompt":"A digital tablet showing marketing analytics charts and graphs, surrounded by social media icons, bright and professional workspace"},{"product_name":"Creative Writing Workshop","price":29.99,"quantity":1,"image_prompt":"An open notebook with handwritten notes and a pen, soft natural light, cozy desk setup with plants and books"}],
+};

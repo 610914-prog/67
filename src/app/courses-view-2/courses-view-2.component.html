@@ -1,0 +1,316 @@
+<div class="row-layout product-list-page-row-layout">
+  <div class="column-layout product-list-page-column-layout">
+    <div class="column-layout product-list-header-courses">
+      <h3 class="content">
+        Course Catalog
+      </h3>
+      <p class="content">
+        Browse all available online classes and courses.
+      </p>
+    </div>
+    <div class="row-layout product-list-content-courses">
+      <div class="column-layout product-list-filters-courses">
+        <div class="column-layout product-list-header-courses">
+          <igx-list class="category-list-courses">
+            <igx-list-item [isHeader]="true">Category</igx-list-item>
+            <igx-list-item [selected]="this.categoryListCoursesSelectedItem1 != null && this.categoryListCoursesSelectedItem1 === '1'" (click)="categoryListCoursesSelectedItem1 = '1'">
+              <span igxListLineTitle>Mathematics</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.categoryListCoursesSelectedItem1 != null && this.categoryListCoursesSelectedItem1 === '2'" (click)="categoryListCoursesSelectedItem1 = '2'">
+              <span igxListLineTitle>Science</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.categoryListCoursesSelectedItem1 != null && this.categoryListCoursesSelectedItem1 === '3'" (click)="categoryListCoursesSelectedItem1 = '3'">
+              <span igxListLineTitle>English</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.categoryListCoursesSelectedItem1 != null && this.categoryListCoursesSelectedItem1 === '4'" (click)="categoryListCoursesSelectedItem1 = '4'">
+              <span igxListLineTitle>History</span>
+            </igx-list-item>
+          </igx-list>
+          <a class="ig-typography__body-2 category-see-more">
+            See more
+          </a>
+        </div>
+        <igx-list class="category-list-courses">
+          <igx-list-item [isHeader]="true">Price</igx-list-item>
+          <igx-list-item [selected]="this.priceRangeListCoursesSelectedItem1 != null && this.priceRangeListCoursesSelectedItem1 === '1'" (click)="priceRangeListCoursesSelectedItem1 = '1'">
+            <span igxListLineTitle>Free</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.priceRangeListCoursesSelectedItem1 != null && this.priceRangeListCoursesSelectedItem1 === '2'" (click)="priceRangeListCoursesSelectedItem1 = '2'">
+            <span igxListLineTitle>$1-$50</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.priceRangeListCoursesSelectedItem1 != null && this.priceRangeListCoursesSelectedItem1 === '3'" (click)="priceRangeListCoursesSelectedItem1 = '3'">
+            <span igxListLineTitle>$51-$100</span>
+          </igx-list-item>
+        </igx-list>
+        <div class="column-layout product-list-header-courses">
+          <igx-list class="category-list-courses">
+            <igx-list-item [isHeader]="true">Instructor</igx-list-item>
+            <igx-list-item [selected]="this.instructorListCoursesSelectedItem1 != null && this.instructorListCoursesSelectedItem1 === '1'" (click)="instructorListCoursesSelectedItem1 = '1'">
+              <span igxListLineTitle>Mr. Smith</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.instructorListCoursesSelectedItem1 != null && this.instructorListCoursesSelectedItem1 === '2'" (click)="instructorListCoursesSelectedItem1 = '2'">
+              <span igxListLineTitle>Ms. Johnson</span>
+            </igx-list-item>
+            <igx-list-item [selected]="this.instructorListCoursesSelectedItem1 != null && this.instructorListCoursesSelectedItem1 === '3'" (click)="instructorListCoursesSelectedItem1 = '3'">
+              <span igxListLineTitle>Dr. Davis</span>
+            </igx-list-item>
+          </igx-list>
+          <a class="ig-typography__body-2 category-see-more">
+            See more
+          </a>
+        </div>
+        <igx-list class="category-list-courses">
+          <igx-list-item [isHeader]="true">Rating</igx-list-item>
+          <igx-list-item [selected]="this.ratingListCoursesSelectedItem1 != null && this.ratingListCoursesSelectedItem1 === '1'" (click)="ratingListCoursesSelectedItem1 = '1'">
+            <span igxListLineTitle>5 Stars</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.ratingListCoursesSelectedItem1 != null && this.ratingListCoursesSelectedItem1 === '2'" (click)="ratingListCoursesSelectedItem1 = '2'">
+            <span igxListLineTitle>4 Stars &amp; Up</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.ratingListCoursesSelectedItem1 != null && this.ratingListCoursesSelectedItem1 === '3'" (click)="ratingListCoursesSelectedItem1 = '3'">
+            <span igxListLineTitle>3 Stars &amp; Up</span>
+          </igx-list-item>
+        </igx-list>
+      </div>
+      <div class="column-layout product-list-right-content-courses">
+        <div class="row-layout page-results-sorting-courses">
+          <p class="results-count-courses">
+            Showing 1-6 of 25 results
+          </p>
+          <igx-select type="box" placeholder="Sort by" class="sort-by-courses">
+            <igx-select-item value="popularity">
+              Popularity
+            </igx-select-item>
+            <igx-select-item value="price-asc">
+              Price: Low to High
+            </igx-select-item>
+            <igx-select-item value="price-desc">
+              Price: High to Low
+            </igx-select-item>
+            <igx-select-item value="rating">
+              Rating
+            </igx-select-item>
+          </igx-select>
+        </div>
+        <div class="row-layout product-cards-row-courses">
+          <igx-card class="course-card-1">
+            <igx-card-media height="200px">
+              <img src="/assets/an-image-representing-advanced-eaa5e5e307a0.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Advanced Mathematics
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Dive deep into numerical theories.
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout course-card-1-content">
+                <div class="row-layout course-card-1-rating">
+                  <igc-rating [(ngModel)]="ngModel" class="course-card-1-stars"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (150)
+                  </p>
+                </div>
+                <h6 class="content">
+                  Highly Recommended
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="course-card-1-action">
+                  <igx-icon>
+                    arrow_forward
+                  </igx-icon>
+                  <span>View Course</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="course-card-1">
+            <igx-card-media height="200px">
+              <img src="/assets/an-image-representing-biology-515a913430c1.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Introduction to Biology
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Explore the world of biology.
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout course-card-1-content">
+                <div class="row-layout course-card-1-rating">
+                  <igc-rating [(ngModel)]="ngModel1" class="course-card-1-stars"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (250)
+                  </p>
+                </div>
+                <h6 class="content">
+                  Bestseller
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="course-card-1-action">
+                  <igx-icon>
+                    arrow_forward
+                  </igx-icon>
+                  <span>View Course</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="course-card-1">
+            <igx-card-media height="200px">
+              <img src="/assets/an-image-representing-creative-8c5b9e541e5c.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Creative Writing Workshop
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Master the art of creative writing.
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout course-card-1-content">
+                <div class="row-layout course-card-1-rating">
+                  <igc-rating [(ngModel)]="ngModel2" class="course-card-1-stars"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (95)
+                  </p>
+                </div>
+                <h6 class="content">
+                  New Release
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="course-card-1-action">
+                  <igx-icon>
+                    arrow_forward
+                  </igx-icon>
+                  <span>View Course</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="course-card-1">
+            <igx-card-media height="200px">
+              <img src="/assets/an-image-representing-ancient-839b0a552523.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Ancient Civilizations
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Uncover the past.
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout course-card-1-content">
+                <div class="row-layout course-card-1-rating">
+                  <igc-rating [(ngModel)]="ngModel3" class="course-card-1-stars"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (60)
+                  </p>
+                </div>
+                <h6 class="content">
+                  Popular Choice
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="course-card-1-action">
+                  <igx-icon>
+                    arrow_forward
+                  </igx-icon>
+                  <span>View Course</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="course-card-1">
+            <igx-card-media height="200px">
+              <img src="/assets/an-image-representing-world-ge-a92d474805d0.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                World Geography
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Understanding global dynamics.
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout course-card-1-content">
+                <div class="row-layout course-card-1-rating">
+                  <igc-rating [(ngModel)]="ngModel4" class="course-card-1-stars"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (110)
+                  </p>
+                </div>
+                <h6 class="content">
+                  Engaging Content
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="course-card-1-action">
+                  <igx-icon>
+                    arrow_forward
+                  </igx-icon>
+                  <span>View Course</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="course-card-1">
+            <igx-card-media height="200px">
+              <img src="/assets/an-image-representing-computer-99e0002abff5.png" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Introduction to Computer Science
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Fundamentals of programming logic.
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout course-card-1-content">
+                <div class="row-layout course-card-1-rating">
+                  <igc-rating [(ngModel)]="ngModel5" class="course-card-1-stars"></igc-rating>
+                  <p class="ig-typography__body-2 content">
+                    (210)
+                  </p>
+                </div>
+                <h6 class="content">
+                  High Demand
+                </h6>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" class="course-card-1-action">
+                  <igx-icon>
+                    arrow_forward
+                  </igx-icon>
+                  <span>View Course</span>
+                </button>
+              </ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

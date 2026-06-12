@@ -1,0 +1,107 @@
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="upcoming-sessions-navigation-drawer">
+  <ng-template igxDrawer>
+    <div igxDrawerItem>
+      <span>Admin Console</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Sessions</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Courses</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Calendar</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Drive</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Quizzes/Tests</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Communication</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout upcoming-sessions-content">
+  <div class="row-layout upcoming-sessions-filters">
+    <igx-select type="box" class="all-sessions-select">
+      <igx-select-item value="all">
+        All Sessions
+      </igx-select-item>
+      <igx-select-item value="my">
+        My Sessions
+      </igx-select-item>
+      <label igxLabel>All Sessions</label>
+    </igx-select>
+    <igx-select type="box" class="all-sessions-select">
+      <igx-select-item value="all">
+        All Tags
+      </igx-select-item>
+      <igx-select-item value="math">
+        Math
+      </igx-select-item>
+      <label igxLabel>Tags</label>
+    </igx-select>
+    <igx-input-group type="box" class="session-title-input">
+      <igx-prefix>
+        <igx-icon class="icon-4tr-8hf">
+          search
+        </igx-icon>
+      </igx-prefix>
+      <input type="text" [(ngModel)]="value" placeholder="Enter session title" igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+  </div>
+  <igx-tabs class="upcoming-sessions-tabs">
+    <igx-tab-item class="upcoming-sessions-tab-upcoming">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>Upcoming</span>
+      </igx-tab-header>
+    </igx-tab-item>
+    <igx-tab-item class="upcoming-sessions-tab-upcoming">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>Past</span>
+      </igx-tab-header>
+    </igx-tab-item>
+    <igx-tab-item class="upcoming-sessions-tab-upcoming">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>Summary</span>
+      </igx-tab-header>
+    </igx-tab-item>
+  </igx-tabs>
+  <igx-card class="upcoming-session-card">
+    <igx-card-header>
+      <h3 igxCardHeaderTitle>
+        Title goes here...
+      </h3>
+      <h5 igxCardHeaderSubtitle>
+        Subtitle goes here...
+      </h5>
+    </igx-card-header>
+    <igx-card-content>
+      <div class="column-layout upcoming-session-details">
+        <h5 class="content">
+          Science Lab - Physics
+        </h5>
+        <p class="content">
+          Instructor: Jane Smith
+        </p>
+        <p class="ig-typography__caption content">
+          Date: 2023-11-25, Time: 02:00 PM
+        </p>
+      </div>
+    </igx-card-content>
+    <igx-card-actions>
+      <ng-container igxStart>
+        <button igxButton="outlined" type="button" class="upcoming-session-edit-button">
+          Edit
+        </button>
+        <button igxButton="contained" type="button" class="upcoming-session-edit-button">
+          View
+        </button>
+      </ng-container>
+      <ng-container igxEnd></ng-container>
+    </igx-card-actions>
+  </igx-card>
+</div>

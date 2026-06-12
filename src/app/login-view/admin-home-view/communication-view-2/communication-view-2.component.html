@@ -1,0 +1,175 @@
+<div class="row-layout admin-communication-management-row">
+  <div class="column-layout admin-communication-management-column">
+    <div class="row-layout admin-communication-header-buttons">
+      <div class="column-layout admin-communication-header-text">
+        <h3 class="content">
+          Communication
+        </h3>
+        <p class="content">
+          Connect with instructors and peers through various channels.
+        </p>
+      </div>
+      <div class="row-layout admin-communication-action-buttons">
+        <button igxButton="contained" type="button" class="admin-start-new-chat-button">
+          <igx-icon>
+            chat
+          </igx-icon>
+          <span>Start New Chat</span>
+        </button>
+        <button igxButton="outlined" type="button" class="admin-start-new-chat-button">
+          View Announcements
+        </button>
+      </div>
+    </div>
+    <div class="row-layout admin-communication-filter-search">
+      <igx-input-group type="search" class="admin-communication-search-input">
+        <igx-prefix>
+          <igx-icon class="admin-communication-search-icon">
+            search
+          </igx-icon>
+        </igx-prefix>
+        <input type="search" [(ngModel)]="value" placeholder="Search channels..." igxInput />
+        <label igxLabel>Search</label>
+      </igx-input-group>
+      <div class="row-layout admin-communication-filter-dropdowns">
+        <igx-select type="box" placeholder="Filter by type" class="admin-filter-channel-type">
+          <igx-select-item value="all">
+            All Types
+          </igx-select-item>
+          <igx-select-item value="course">
+            Course Channels
+          </igx-select-item>
+          <igx-select-item value="private">
+            Private Chats
+          </igx-select-item>
+        </igx-select>
+        <igx-select type="box" placeholder="Filter by status" class="admin-filter-channel-type">
+          <igx-select-item value="all">
+            All Statuses
+          </igx-select-item>
+          <igx-select-item value="active">
+            Active
+          </igx-select-item>
+          <igx-select-item value="archived">
+            Archived
+          </igx-select-item>
+        </igx-select>
+      </div>
+    </div>
+    <div class="column-layout admin-communication-card-layout-section">
+      <div class="row-layout admin-communication-cards-row">
+        <igx-card class="admin-communication-card-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              General Discussion
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Course: All Students
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout admin-communication-card-1-content">
+              <p class="admin-communication-card-1-description">
+                Open forum for all students to discuss anything.
+              </p>
+              <div class="row-layout admin-communication-card-1-members">
+                <div class="row-layout admin-communication-card-1-members-count">
+                  <igx-icon class="admin-communication-card-1-members-icon">
+                    people
+                  </igx-icon>
+                  <p class="ig-typography__body-2 admin-communication-card-1-members-text">
+                    150 members
+                  </p>
+                </div>
+              </div>
+            </div>
+          </igx-card-content>
+          <igx-card-actions>
+            <ng-container igxStart>
+              <button igxButton="contained" type="button" class="admin-communication-card-1-action">
+                <igx-icon>
+                  message
+                </igx-icon>
+                <span>Join Chat</span>
+              </button>
+            </ng-container>
+          </igx-card-actions>
+        </igx-card>
+        <igx-card class="admin-communication-card-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              Mathematics Help
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Course: Advanced Mathematics
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout admin-communication-card-1-content">
+              <p class="admin-communication-card-1-description">
+                Dedicated channel for math-related questions and discussions.
+              </p>
+              <div class="row-layout admin-communication-card-1-members">
+                <div class="row-layout admin-communication-card-1-members-count">
+                  <igx-icon class="admin-communication-card-1-members-icon">
+                    people
+                  </igx-icon>
+                  <p class="ig-typography__body-2 admin-communication-card-1-members-text">
+                    50 members
+                  </p>
+                </div>
+              </div>
+            </div>
+          </igx-card-content>
+          <igx-card-actions>
+            <ng-container igxStart>
+              <button igxButton="contained" type="button" class="admin-communication-card-1-action">
+                <igx-icon>
+                  message
+                </igx-icon>
+                <span>Join Chat</span>
+              </button>
+            </ng-container>
+          </igx-card-actions>
+        </igx-card>
+        <igx-card class="admin-communication-card-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              Physics Study Group
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Course: Introduction to Physics
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout admin-communication-card-1-content">
+              <p class="admin-communication-card-1-description">
+                Collaborate with peers on physics concepts and problems.
+              </p>
+              <div class="row-layout admin-communication-card-1-members">
+                <div class="row-layout admin-communication-card-1-members-count">
+                  <igx-icon class="admin-communication-card-1-members-icon">
+                    people
+                  </igx-icon>
+                  <p class="ig-typography__body-2 admin-communication-card-1-members-text">
+                    30 members
+                  </p>
+                </div>
+              </div>
+            </div>
+          </igx-card-content>
+          <igx-card-actions>
+            <ng-container igxStart>
+              <button igxButton="contained" type="button" class="admin-communication-card-1-action">
+                <igx-icon>
+                  message
+                </igx-icon>
+                <span>Join Chat</span>
+              </button>
+            </ng-container>
+          </igx-card-actions>
+        </igx-card>
+      </div>
+    </div>
+  </div>
+</div>

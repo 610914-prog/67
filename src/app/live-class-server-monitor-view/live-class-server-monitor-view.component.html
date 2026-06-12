@@ -1,0 +1,30 @@
+<div class="column-layout live-class-server-monitor-container">
+  <h3 class="content">
+    Live Class Server Monitoring
+  </h3>
+  <p class="content">
+    Monitor live class activity, recordings, and whiteboards.
+  </p>
+  <igx-list class="live-class-activity-list">
+    <igx-list-item [selected]="this.liveClassActivityListSelectedItem != null && this.liveClassActivityListSelectedItem === '0'" (click)="liveClassActivityListSelectedItem = '0'">
+      <span igxListLineTitle>User 'John Doe' joined class 'Algebra Session'</span>
+      <span igxListLineSubTitle>Subtitle...</span>
+    </igx-list-item>
+    <igx-list-item [selected]="this.liveClassActivityListSelectedItem != null && this.liveClassActivityListSelectedItem === '1'" (click)="liveClassActivityListSelectedItem = '1'">
+      <span igxListLineTitle>Whiteboard activity detected for 'Algebra Session'</span>
+      <span igxListLineSubTitle>Subtitle...</span>
+    </igx-list-item>
+    <igx-list-item [selected]="this.liveClassActivityListSelectedItem != null && this.liveClassActivityListSelectedItem === '2'" (click)="liveClassActivityListSelectedItem = '2'">
+      <span igxListLineTitle>Recording started for 'Algebra Session'</span>
+      <span igxListLineSubTitle>Subtitle...</span>
+    </igx-list-item>
+  </igx-list>
+  <igx-input-group type="box" class="live-class-whiteboard-data">
+    <label igxLabel>Live Whiteboard Data</label>
+    <textarea [(ngModel)]="value" disabled="true" igxInput></textarea>
+  </igx-input-group>
+  <igx-input-group type="box" class="live-class-recording-data">
+    <label igxLabel>Live Recording Status</label>
+    <textarea [(ngModel)]="value1" disabled="true" igxInput></textarea>
+  </igx-input-group>
+</div>

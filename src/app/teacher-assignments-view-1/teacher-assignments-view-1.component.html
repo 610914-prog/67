@@ -1,0 +1,46 @@
+<h3 class="teacher-assignments-title">
+  My Assignments
+</h3>
+<igx-input-group type="box" class="teacher-assignments-search">
+  <igx-prefix>
+    <igx-icon class="icon-5-7iki">
+      search
+    </igx-icon>
+  </igx-prefix>
+  <input type="text" [(ngModel)]="value" placeholder="Search assignments..." igxInput />
+  <label igxLabel>Label</label>
+</igx-input-group>
+<igx-list class="teacher-assignments-list">
+  <igx-list-item [selected]="this.teacherAssignmentsListSelectedItem1 != null && this.teacherAssignmentsListSelectedItem1 === '0'" (click)="teacherAssignmentsListSelectedItem1 = '0'">
+    <span igxListThumbnail>
+      <igx-avatar shape="circle" class="avatar-6ekmrc">
+        <igx-icon>
+          assignment
+        </igx-icon>
+      </igx-avatar>
+    </span>
+    <span igxListLineTitle>Algebra Homework 1</span>
+    <span igxListLineSubTitle>Course: Advanced Mathematics</span>
+    <span igxListAction>
+      <igx-icon class="icon-5-7iki">
+        edit
+      </igx-icon>
+    </span>
+  </igx-list-item>
+  <igx-list-item [selected]="this.teacherAssignmentsListSelectedItem1 != null && this.teacherAssignmentsListSelectedItem1 === '1'" (click)="teacherAssignmentsListSelectedItem1 = '1'">
+    <span igxListThumbnail>
+      <igx-avatar shape="circle" class="avatar-6ekmrc">
+        <igx-icon>
+          science
+        </igx-icon>
+      </igx-avatar>
+    </span>
+    <span igxListLineTitle>Physics Lab Report</span>
+    <span igxListLineSubTitle>Course: Intro to Physics</span>
+    <span igxListAction>
+      <igx-icon class="icon-5-7iki">
+        edit
+      </igx-icon>
+    </span>
+  </igx-list-item>
+</igx-list>

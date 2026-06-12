@@ -1,0 +1,80 @@
+<igx-navbar class="va-classes-navbar">
+  <igx-navbar-action>
+    <button igxIconButton="flat" [igxToggleAction]="navigationDrawer">
+      <igx-icon>
+        menu
+      </igx-icon>
+    </button>
+  </igx-navbar-action>
+  <igx-navbar-title class="navbar-content">
+    <h6 class="h6">
+      VA Classes
+    </h6>
+  </igx-navbar-title>
+  <button igxIconButton="flat">
+    <igx-icon>
+      search
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      notifications
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat">
+    <igx-icon>
+      account_circle
+    </igx-icon>
+  </button>
+</igx-navbar>
+<div class="row-layout main-content-layout">
+  <igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" #navigationDrawer class="navigation-drawer">
+    <ng-template igxDrawer>
+      <div igxDrawerItem [active]="isActive(`/dashboard-view-2`)" [routerLink]="[`/dashboard-view-2`]">
+        <span>Dashboard</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/sessions-view-2`)" [routerLink]="[`/sessions-view-2`]">
+        <span>Sessions</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/courses-view-2`)" [routerLink]="[`/courses-view-2`]">
+        <span>Courses</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/calendar-view-3`)" [routerLink]="[`/calendar-view-3`]">
+        <span>Calendar</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/drive-view-3`)" [routerLink]="[`/drive-view-3`]">
+        <span>Drive</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/quizzes-tests-view-3`)" [routerLink]="[`/quizzes-tests-view-3`]">
+        <span>Quizzes/Tests</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/communication-view-3`)" [routerLink]="[`/communication-view-3`]">
+        <span>Communication</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Shopping Cart</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Server Monitor</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Live Class</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/invoice-management-view`)" [routerLink]="[`/invoice-management-view`]">
+        <span>Invoices</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/profile-view`)" [routerLink]="[`/profile-view`]">
+        <span>Profile</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/settings-view`)" [routerLink]="[`/settings-view`]">
+        <span>Settings</span>
+      </div>
+      <div igxDrawerItem>
+        <span>Live Class</span>
+      </div>
+    </ng-template>
+  </igx-nav-drawer>
+  <div class="page-container">
+    <router-outlet></router-outlet>
+  </div>
+</div>

@@ -1,0 +1,18 @@
+<h3 class="admin-students-title">
+  Manage Students
+</h3>
+<igx-input-group type="box" class="admin-students-search">
+  <igx-prefix>
+    <igx-icon class="icon-w-6i-8-5w">
+      search
+    </igx-icon>
+  </igx-prefix>
+  <input type="text" [(ngModel)]="value" placeholder="Search students..." igxInput />
+  <label igxLabel>Label</label>
+</igx-input-group>
+<igx-grid [data]="northwindEmployees" primaryKey="employeeID" [allowFiltering]="true" filterMode="excelStyleFilter" class="admin-students-grid">
+  <igx-column field="id" header="ID" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+  <igx-column field="name" header="Name" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+  <igx-column field="email" header="Email" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+  <igx-column field="course" header="Course" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+</igx-grid>

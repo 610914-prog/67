@@ -1,0 +1,138 @@
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="session-details-navigation-drawer">
+  <ng-template igxDrawer>
+    <div igxDrawerItem>
+      <span>Admin Console</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Sessions</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Courses</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Calendar</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Drive</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Quizzes/Tests</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Communication</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout session-details-content">
+  <div class="row-layout session-details-header-buttons">
+    <button igxButton="flat" type="button" class="session-details-back-button">
+      <igx-icon>
+        arrow_back
+      </igx-icon>
+      <span>Back to Sessions</span>
+    </button>
+  </div>
+  <h3 class="content">
+    Math Grade 6 - Algebra
+  </h3>
+  <div class="column-layout session-info-grid">
+    <div class="row-layout session-info-row-1">
+      <p class="content">
+        60 mins
+      </p>
+      <p class="content">
+        100 Credits
+      </p>
+      <p class="content">
+        Algebra
+      </p>
+    </div>
+    <div class="row-layout session-info-row-1">
+      <p class="content">
+        #math #grade6
+      </p>
+      <p class="content">
+        Math Grade 6 Service
+      </p>
+      <p class="content">
+        John Doe
+      </p>
+    </div>
+    <div class="row-layout session-info-row-1">
+      <p class="content">
+        Status: Scheduled
+      </p>
+    </div>
+  </div>
+  <button igxButton="contained" type="button" [routerLink]="[`/live-class-server-monitor-view`]" class="go-to-session-button">
+    Go to Session
+  </button>
+  <div class="column-layout session-info-grid">
+    <p class="content">
+      Instructor Link
+    </p>
+    <igx-input-group type="box" class="instructor-link-url">
+      <input type="text" [(ngModel)]="value" disabled="true" igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+    <p class="content">
+      Moderator Link
+    </p>
+    <igx-input-group type="box" class="instructor-link-url">
+      <input type="text" [(ngModel)]="value1" disabled="true" igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+    <p class="content">
+      Learner Link
+    </p>
+    <igx-input-group type="box" class="instructor-link-url">
+      <input type="text" [(ngModel)]="value2" disabled="true" igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+  </div>
+  <div class="row-layout session-info-row-1">
+    <button igxIconButton="flat" class="edit-session-icon-button">
+      <igx-icon>
+        edit
+      </igx-icon>
+    </button>
+    <button igxIconButton="flat" class="edit-session-icon-button">
+      <igx-icon>
+        groups
+      </igx-icon>
+    </button>
+    <button igxIconButton="flat" class="edit-session-icon-button">
+      <igx-icon>
+        calendar_month
+      </igx-icon>
+    </button>
+    <button igxIconButton="flat" class="edit-session-icon-button">
+      <igx-icon>
+        videocam
+      </igx-icon>
+    </button>
+    <button igxIconButton="flat" class="edit-session-icon-button">
+      <igx-icon>
+        folder
+      </igx-icon>
+    </button>
+    <button igxIconButton="flat" class="edit-session-icon-button">
+      <igx-icon>
+        how_to_reg
+      </igx-icon>
+    </button>
+    <button igxIconButton="flat" class="edit-session-icon-button">
+      <igx-icon>
+        rate_review
+      </igx-icon>
+    </button>
+  </div>
+  <div class="row-layout session-management-buttons">
+    <button igxButton="outlined" type="button" class="session-details-back-button">
+      Cancel
+    </button>
+    <button igxButton="contained" type="button" class="delete-session-button">
+      Delete
+    </button>
+  </div>
+</div>

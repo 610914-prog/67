@@ -1,0 +1,76 @@
+:host {
+  height: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+}
+.drive-navigation-drawer {
+  min-width: min-content;
+  min-height: 0;
+  max-width: 320px;
+  flex-shrink: 0;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.drive-content {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.row-layout {
+  display: flex;
+}
+.drive-header {
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.drive-view-title {
+  height: max-content;
+  min-width: min-content;
+}
+.icon-1k-5jisr {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+}
+.avatar-njr-5-4 {
+  --ig-size: var(--ig-size-small);
+}
+.drive-select {
+  min-width: 180px;
+  flex-shrink: 0;
+}
+.drive-search-input {
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}
+.drive-add-button {
+  right: 24px;
+  top: unset;
+  bottom: 24px;
+  position: absolute;
+  width: max-content;
+  height: max-content;
+}
+.drive-files-list {
+  height: max-content;
+}

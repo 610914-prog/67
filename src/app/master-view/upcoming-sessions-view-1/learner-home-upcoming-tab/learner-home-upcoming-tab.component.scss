@@ -1,0 +1,67 @@
+:host {
+  height: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+}
+.row-layout {
+  display: flex;
+}
+.learner-sessions-header {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.learner-sessions-tabs {
+  height: max-content;
+  min-width: 0;
+  min-height: 0;
+}
+.learner-sessions-tab-upcoming {
+  min-width: 100%;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.no-upcoming-sessions-message {
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.learner-back-arrow {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+}
+.no-upcoming-sessions-icon {
+  --size: 48px;
+  font-size: 48px;
+  width: 48px;
+  height: 48px;
+}
+.no-upcoming-sessions-text {
+  height: max-content;
+  min-width: min-content;
+}
+.learner-session-search {
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}

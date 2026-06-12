@@ -1,0 +1,3 @@
+export const Students: Record<string, any> = {
+  'StudentsType': [{"student_id":1,"name":"Alice Johnson","email":"alice.johnson@example.com","course":"Computer Science","status":"active"},{"student_id":2,"name":"Bob Smith","email":"bob.smith@example.com","course":"Mathematics","status":"active"},{"student_id":3,"name":"Carol White","email":"carol.white@example.com","course":"Physics","status":"inactive"},{"student_id":4,"name":"David Brown","email":"david.brown@example.com","course":"Chemistry","status":"active"},{"student_id":5,"name":"Eva Green","email":"eva.green@example.com","course":"Biology","status":"active"}],
+};

@@ -1,0 +1,69 @@
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="network-home-navigation-drawer">
+  <ng-template igxDrawer>
+    <div igxDrawerItem>
+      <span>Admin Console</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Sessions</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Courses</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Calendar</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Drive</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Quizzes/Tests</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Communication</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout network-home-content">
+  <div class="column-layout upcoming-sessions-header">
+    <h3 class="content">
+      Upcoming Sessions
+    </h3>
+    <p class="content">
+      Here's a list of your upcoming sessions.
+    </p>
+  </div>
+  <igx-card class="session-card">
+    <igx-card-header>
+      <h3 igxCardHeaderTitle>
+        Title goes here...
+      </h3>
+      <h5 igxCardHeaderSubtitle>
+        Subtitle goes here...
+      </h5>
+    </igx-card-header>
+    <igx-card-content>
+      <div class="column-layout session-details">
+        <h5 class="content">
+          Math Session - Algebra
+        </h5>
+        <p class="content">
+          Instructor: John Doe
+        </p>
+        <p class="ig-typography__caption content">
+          Date: 2023-11-20, Time: 10:00 AM
+        </p>
+      </div>
+    </igx-card-content>
+    <igx-card-actions>
+      <ng-container igxStart>
+        <button igxButton="outlined" type="button" class="session-edit-button">
+          Edit
+        </button>
+        <button igxButton="contained" type="button" class="session-edit-button">
+          View
+        </button>
+      </ng-container>
+      <ng-container igxEnd></ng-container>
+    </igx-card-actions>
+  </igx-card>
+</div>

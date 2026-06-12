@@ -1,0 +1,178 @@
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="accounting-navigation-drawer">
+  <ng-template igxDrawer>
+    <div igxDrawerItem>
+      <span>Session Services</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Learners</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Payments</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Settings</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout accounting-dashboard-content">
+  <div class="row-layout accounting-header">
+    <h3 class="content">
+      Accounting Dashboard
+    </h3>
+    <igx-select type="box" class="month-to-date-select">
+      <igx-select-item value="current">
+        Current Month
+      </igx-select-item>
+      <igx-select-item value="previous">
+        Previous Month
+      </igx-select-item>
+      <label igxLabel>Month to date</label>
+    </igx-select>
+  </div>
+  <div class="row-layout dashboard-metrics">
+    <igx-card class="total-earnings-card">
+      <igx-card-header>
+        <div igxCardThumbnail>
+          <igx-avatar shape="circle" class="total-earnings-avatar total-earnings-avatar_1">
+            <igx-icon class="icon">
+              attach_money
+            </igx-icon>
+          </igx-avatar>
+        </div>
+        <h3 igxCardHeaderTitle>
+          Total Earnings
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+      </h5>
+      </igx-card-header>
+      <igx-card-content>
+        <div class="column-layout total-earnings-content">
+          <h3 class="content">
+            $12,345
+          </h3>
+          <div class="row-layout total-earnings-growth">
+            <p class="ig-typography__subtitle-2 total-earnings-growth-rate">
+              +5%
+            </p>
+            <p class="ig-typography__body-2 content">
+              vs last month
+            </p>
+          </div>
+        </div>
+      </igx-card-content>
+    </igx-card>
+    <igx-card class="total-earnings-card">
+      <igx-card-header>
+        <div igxCardThumbnail>
+          <igx-avatar shape="circle" class="total-payments-avatar total-payments-avatar_1">
+            <igx-icon class="icon_1">
+              payments
+            </igx-icon>
+          </igx-avatar>
+        </div>
+        <h3 igxCardHeaderTitle>
+          Total Payments
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+      </h5>
+      </igx-card-header>
+      <igx-card-content>
+        <div class="column-layout total-earnings-content">
+          <h3 class="content">
+            $9,876
+          </h3>
+          <div class="row-layout total-earnings-growth">
+            <p class="ig-typography__subtitle-2 total-payments-growth-rate">
+              -2%
+            </p>
+            <p class="ig-typography__body-2 content">
+              vs last month
+            </p>
+          </div>
+        </div>
+      </igx-card-content>
+    </igx-card>
+    <igx-card class="total-earnings-card">
+      <igx-card-header>
+        <div igxCardThumbnail>
+          <igx-avatar shape="circle" class="paid-invoices-avatar paid-invoices-avatar_1">
+            <igx-icon class="icon_2">
+              check_circle
+            </igx-icon>
+          </igx-avatar>
+        </div>
+        <h3 igxCardHeaderTitle>
+          Paid Invoices
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+      </h5>
+      </igx-card-header>
+      <igx-card-content>
+        <div class="column-layout total-earnings-content">
+          <h3 class="content">
+            85
+          </h3>
+          <div class="row-layout total-earnings-growth">
+            <p class="ig-typography__subtitle-2 total-earnings-growth-rate">
+              +10%
+            </p>
+            <p class="ig-typography__body-2 content">
+              vs last month
+            </p>
+          </div>
+        </div>
+      </igx-card-content>
+    </igx-card>
+    <igx-card class="total-earnings-card">
+      <igx-card-header>
+        <div igxCardThumbnail>
+          <igx-avatar shape="circle" class="unpaid-invoices-avatar unpaid-invoices-avatar_1">
+            <igx-icon class="icon_3">
+              cancel
+            </igx-icon>
+          </igx-avatar>
+        </div>
+        <h3 igxCardHeaderTitle>
+          Unpaid Invoices
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+      </h5>
+      </igx-card-header>
+      <igx-card-content>
+        <div class="column-layout total-earnings-content">
+          <h3 class="content">
+            12
+          </h3>
+          <div class="row-layout total-earnings-growth">
+            <p class="ig-typography__subtitle-2 total-payments-growth-rate">
+              +1%
+            </p>
+            <p class="ig-typography__body-2 content">
+              vs last month
+            </p>
+          </div>
+        </div>
+      </igx-card-content>
+    </igx-card>
+  </div>
+  <apx-chart [series]="series" [chart]="chart" [stroke]="stroke" [title]="title" [theme]="theme" [legend]="legend" [markers]="markers" [dataLabels]="dataLabels" class="accounting-chart"></apx-chart>
+  <p class="content">
+    Payments
+  </p>
+  <igx-input-group type="box" class="search-customer-input">
+    <igx-prefix>
+      <igx-icon class="icon-avqu-9r">
+        search
+      </igx-icon>
+    </igx-prefix>
+    <input type="text" [(ngModel)]="value" placeholder="Search customer..." igxInput />
+    <label igxLabel>Label</label>
+  </igx-input-group>
+  <igx-grid [data]="northwindEmployees" primaryKey="employeeID" [allowFiltering]="true" filterMode="excelStyleFilter" class="payments-grid">
+    <igx-column field="customer" header="Customer" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="amount" header="Amount" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="object" header="Object" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="paid_as" header="Paid as" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="description" header="Description" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+  </igx-grid>
+</div>

@@ -1,0 +1,508 @@
+<div class="column-layout admin-dashboard-page-column-layout">
+  <div class="column-layout admin-header-title-block-dashboard">
+    <h3 class="content">
+      Admin Dashboard
+    </h3>
+    <p class="content">
+      Welcome to your admin dashboard. Manage users, sessions, courses, and more.
+    </p>
+  </div>
+  <div class="row-layout admin-dashboard-metrics-row">
+    <igx-card class="admin-upcoming-sessions-card">
+      <igx-card-header>
+        <div igxCardThumbnail>
+          <igx-avatar shape="circle" class="admin-upcoming-sessions-avatar admin-upcoming-sessions-avatar_1">
+            <igx-icon class="icon">
+              event
+            </igx-icon>
+          </igx-avatar>
+        </div>
+        <h3 igxCardHeaderTitle>
+          Upcoming Sessions
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+      </h5>
+      </igx-card-header>
+      <igx-card-content>
+        <div class="column-layout admin-upcoming-sessions-content">
+          <h3 class="content">
+            5
+          </h3>
+          <div class="row-layout admin-upcoming-sessions-growth">
+            <p class="ig-typography__subtitle-2 admin-upcoming-sessions-growth-rate">
+              +1
+            </p>
+            <p class="ig-typography__body-2 content">
+              new this week
+            </p>
+          </div>
+        </div>
+      </igx-card-content>
+    </igx-card>
+    <igx-card class="admin-upcoming-sessions-card">
+      <igx-card-header>
+        <div igxCardThumbnail>
+          <igx-avatar shape="circle" class="admin-completed-courses-avatar admin-completed-courses-avatar_1">
+            <igx-icon class="icon_1">
+              school
+            </igx-icon>
+          </igx-avatar>
+        </div>
+        <h3 igxCardHeaderTitle>
+          Completed Courses
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+      </h5>
+      </igx-card-header>
+      <igx-card-content>
+        <div class="column-layout admin-upcoming-sessions-content">
+          <h3 class="content">
+            12
+          </h3>
+          <div class="row-layout admin-completed-courses-growth">
+            <p class="ig-typography__subtitle-2 admin-upcoming-sessions-growth-rate">
+              +3
+            </p>
+            <p class="ig-typography__body-2 content">
+              finished last month
+            </p>
+          </div>
+        </div>
+      </igx-card-content>
+    </igx-card>
+    <igx-card class="admin-upcoming-sessions-card">
+      <igx-card-header>
+        <div igxCardThumbnail>
+          <igx-avatar shape="circle" class="admin-pending-quizzes-avatar admin-pending-quizzes-avatar_1">
+            <igx-icon class="icon_2">
+              quiz
+            </igx-icon>
+          </igx-avatar>
+        </div>
+        <h3 igxCardHeaderTitle>
+          Pending Quizzes
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+      </h5>
+      </igx-card-header>
+      <igx-card-content>
+        <div class="column-layout admin-upcoming-sessions-content">
+          <h3 class="content">
+            3
+          </h3>
+          <div class="row-layout admin-completed-courses-growth">
+            <p class="ig-typography__subtitle-2 admin-pending-quizzes-growth-rate">
+              -1
+            </p>
+            <p class="ig-typography__body-2 content">
+              overdue
+            </p>
+          </div>
+        </div>
+      </igx-card-content>
+    </igx-card>
+    <igx-card class="admin-upcoming-sessions-card">
+      <igx-card-header>
+        <div igxCardThumbnail>
+          <igx-avatar shape="circle" class="admin-drive-storage-avatar admin-drive-storage-avatar_1">
+            <igx-icon class="icon_3">
+              folder
+            </igx-icon>
+          </igx-avatar>
+        </div>
+        <h3 igxCardHeaderTitle>
+          Drive Storage
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+      </h5>
+      </igx-card-header>
+      <igx-card-content>
+        <div class="column-layout admin-upcoming-sessions-content">
+          <h3 class="content">
+            75%
+          </h3>
+          <div class="row-layout admin-completed-courses-growth">
+            <p class="ig-typography__subtitle-2 admin-pending-quizzes-growth-rate">
+              15GB
+            </p>
+            <p class="ig-typography__body-2 content">
+              used
+            </p>
+          </div>
+        </div>
+      </igx-card-content>
+    </igx-card>
+  </div>
+  <div class="row-layout admin-dashboard-statistics-row">
+    <div class="column-layout admin-dashboard-stats-left-column">
+      <div class="row-layout admin-dashboard-stats-charts-row">
+        <div class="column-layout admin-basic-dashboard-section-chart-1">
+          <div class="column-layout admin-header-title-block-dashboard">
+            <h5 class="content">
+              Course Progress
+            </h5>
+            <p class="ig-typography__body-2 content">
+              Overview of your progress in active courses.
+            </p>
+          </div>
+          <igx-category-chart [dataSource]="coursesCourses" chartType="column" chartTitle="Course Completion" xAxisTitle="Course" yAxisTitle="Percentage" includedProperties="Course,Completion" computedPlotAreaMarginMode="series" class="admin-course-progress-chart"></igx-category-chart>
+        </div>
+        <div class="column-layout admin-basic-dashboard-section-chart-1">
+          <div class="column-layout admin-header-title-block-dashboard">
+            <h5 class="content">
+              Quiz Performance
+            </h5>
+            <p class="ig-typography__body-2 content">
+              Your average scores across different quizzes.
+            </p>
+          </div>
+          <igx-category-chart [dataSource]="quizzesQuizzes" chartType="line" chartTitle="Quiz Scores" xAxisTitle="Quiz" yAxisTitle="Score" includedProperties="Quiz,Score" computedPlotAreaMarginMode="series" class="admin-course-progress-chart"></igx-category-chart>
+        </div>
+      </div>
+      <div class="column-layout admin-basic-dashboard-section-grid">
+        <div class="column-layout admin-header-title-block-dashboard">
+          <h5 class="content">
+            Recent Activity
+          </h5>
+          <p class="ig-typography__body-2 content">
+            Your latest interactions and achievements.
+          </p>
+        </div>
+        <igx-grid [data]="activityActivity" primaryKey="activity_type" [allowFiltering]="true" filterMode="excelStyleFilter" class="admin-recent-activity-grid">
+          <igx-column field="activity_type" header="Activity Type" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+          <igx-column field="course" header="Course" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+          <igx-column field="date" header="Date" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+        </igx-grid>
+      </div>
+    </div>
+    <div class="column-layout admin-dashboard-stats-right-column">
+      <div class="column-layout admin-basic-dashboard-section-list-1">
+        <div class="column-layout admin-header-title-block-dashboard">
+          <h5 class="content">
+            Notifications
+          </h5>
+          <p class="ig-typography__body-2 content">
+            Important updates and alerts.
+          </p>
+        </div>
+        <igx-list class="admin-notifications-list">
+          <igx-list-item [selected]="this.adminNotificationsListSelectedItem != null && this.adminNotificationsListSelectedItem === '0'" (click)="adminNotificationsListSelectedItem = '0'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="admin-notification-avatar-1 admin-notification-avatar-1_1">
+                <igx-icon class="icon_4">
+                  notifications
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Upcoming Session</span>
+            <span igxListLineSubTitle>Your math session is tomorrow.</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.adminNotificationsListSelectedItem != null && this.adminNotificationsListSelectedItem === '1'" (click)="adminNotificationsListSelectedItem = '1'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="admin-notification-avatar-1 admin-notification-avatar-1_2">
+                <igx-icon class="icon_4">
+                  quiz
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Quiz Results</span>
+            <span igxListLineSubTitle>Quiz 1 results are out.</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.adminNotificationsListSelectedItem != null && this.adminNotificationsListSelectedItem === '2'" (click)="adminNotificationsListSelectedItem = '2'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="admin-notification-avatar-1 admin-notification-avatar-1_3">
+                <igx-icon class="icon_4">
+                  folder
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>New Course Material</span>
+            <span igxListLineSubTitle>New course material uploaded to Drive.</span>
+          </igx-list-item>
+        </igx-list>
+      </div>
+      <div class="column-layout admin-basic-dashboard-section-list-1">
+        <div class="column-layout admin-header-title-block-dashboard">
+          <h5 class="content">
+            Quick Links
+          </h5>
+          <p class="content">
+            Access frequently used sections.
+          </p>
+        </div>
+        <igx-list class="admin-notifications-list">
+          <igx-list-item [selected]="this.adminQuickLinksListSelectedItem != null && this.adminQuickLinksListSelectedItem === '0'" (click)="adminQuickLinksListSelectedItem = '0'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="admin-notification-avatar-1 admin-notification-avatar-1_4">
+                <igx-icon class="icon_4">
+                  event
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>My Sessions</span>
+            <span igxListLineSubTitle>View your scheduled sessions.</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.adminQuickLinksListSelectedItem != null && this.adminQuickLinksListSelectedItem === '1'" (click)="adminQuickLinksListSelectedItem = '1'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="admin-notification-avatar-1 admin-notification-avatar-1_5">
+                <igx-icon class="icon_4">
+                  school
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Course Catalog</span>
+            <span igxListLineSubTitle>Browse and enroll in courses.</span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.adminQuickLinksListSelectedItem != null && this.adminQuickLinksListSelectedItem === '2'" (click)="adminQuickLinksListSelectedItem = '2'">
+            <span igxListThumbnail>
+              <igx-avatar shape="circle" class="admin-notification-avatar-1 admin-notification-avatar-1_6">
+                <igx-icon class="icon_4">
+                  folder
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>My Drive</span>
+            <span igxListLineSubTitle>Access shared documents.</span>
+          </igx-list-item>
+        </igx-list>
+      </div>
+    </div>
+  </div>
+  <div class="admin-functional-blocks">
+    <div class="column-layout admin-block-quick-actions">
+      <p class="content">
+        Quick Actions
+      </p>
+      <div class="admin-block-quick-actions-icons">
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              videocam
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Manage Sessions
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              school
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Manage Courses
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              quiz
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Manage Quizzes
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              folder
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Manage Drive
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="column-layout admin-block-quick-actions">
+      <p class="content">
+        User Management
+      </p>
+      <div class="admin-block-quick-actions-icons">
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              person_add
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Add Teacher
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              group_add
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Add Student
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              people
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            View Teachers
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              groups
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            View Students
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="column-layout admin-block-quick-actions">
+      <p class="content">
+        Financials
+      </p>
+      <div class="admin-block-quick-actions-icons">
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              payment
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Setup Payments
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              credit_card
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Manage Credits
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              receipt
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Generate Invoice
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              sync_alt
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            View Transactions
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="column-layout admin-block-quick-actions">
+      <p class="content">
+        Reports &amp; Analytics
+      </p>
+      <div class="admin-block-quick-actions-icons">
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              analytics
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Session Reports
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              bar_chart
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Quiz Reports
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              insights
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Performance Reports
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              payments
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Payment Reports
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="column-layout admin-block-quick-actions">
+      <p class="content">
+        System Settings
+      </p>
+      <div class="admin-block-quick-actions-icons">
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              settings_applications
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            General Settings
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              business
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Organization Settings
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              security
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Roles &amp; Permissions
+          </p>
+        </div>
+        <div class="column-layout admin-icon-button-manage-sessions">
+          <button igxIconButton="flat">
+            <igx-icon>
+              extension
+            </igx-icon>
+          </button>
+          <p class="ig-typography__caption content">
+            Integrations
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

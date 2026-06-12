@@ -1,0 +1,27 @@
+<div class="row-layout admin-teachers-container">
+  <div class="column-layout admin-teachers-column">
+    <div class="column-layout admin-teachers-header">
+      <h3 class="content">
+        Manage Teachers
+      </h3>
+      <p class="content">
+        View and manage registered teachers.
+      </p>
+    </div>
+    <igx-input-group type="box" class="admin-teachers-search-input">
+      <igx-prefix>
+        <igx-icon class="admin-teachers-search-icon">
+          search
+        </igx-icon>
+      </igx-prefix>
+      <input type="text" [(ngModel)]="value" placeholder="Search teachers..." igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+    <igx-grid [data]="northwindEmployees" primaryKey="employeeID" [allowFiltering]="true" filterMode="excelStyleFilter" class="admin-teachers-grid">
+      <igx-column field="id" header="ID" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="name" header="Name" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="email" header="Email" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+      <igx-column field="subject" header="Subject" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    </igx-grid>
+  </div>
+</div>

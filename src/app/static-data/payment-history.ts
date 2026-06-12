@@ -1,0 +1,3 @@
+export const PaymentHistory: Record<string, any> = {
+  'GetPaymentHistoryType': [{"Date":"2024-01-15","Amount":49.99,"Status":"Completed","Method":"Credit Card","Transaction_ID":"TXN100001"},{"Date":"2024-02-15","Amount":49.99,"Status":"Completed","Method":"PayPal","Transaction_ID":"TXN100002"},{"Date":"2024-03-15","Amount":49.99,"Status":"Failed","Method":"Credit Card","Transaction_ID":"TXN100003"},{"Date":"2024-04-15","Amount":49.99,"Status":"Completed","Method":"Debit Card","Transaction_ID":"TXN100004"},{"Date":"2024-05-15","Amount":49.99,"Status":"Pending","Method":"Bank Transfer","Transaction_ID":"TXN100005"}],
+};

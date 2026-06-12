@@ -1,0 +1,106 @@
+:host {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 32px;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.signup-form {
+  justify-content: center;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 32px;
+  position: relative;
+  min-width: 320px;
+  max-width: 560px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.signup-email-input {
+  height: max-content;
+  min-width: min-content;
+}
+.terms-and-conditions-checkbox {
+  width: max-content;
+  height: max-content;
+}
+.signup-button {
+  --ig-size: var(--ig-size-large);
+  height: max-content;
+}
+.signup-header {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.signup-credentials {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout {
+  display: flex;
+}
+.signup-footer {
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.content {
+  height: max-content;
+  min-width: min-content;
+}
+.unsupported {
+  background: radial-gradient(circle at 3.5px 3.5px, rgb(238, 73, 87) 0.5px, transparent 0),
+            radial-gradient(circle at 7.5px 7.5px, rgb(238, 73, 87) 0.5px, transparent 0);
+  background-size: 8px 8px;
+  border-color: rgb(238, 73, 87);
+  border-width: 1px;
+  border-style: solid;
+  color: transparent;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.signup-login-link {
+  color: var(--ig-info-500);
+  cursor: pointer;
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}
+.signup-image {
+  object-fit: cover;
+  min-width: 0;
+  min-height: 0;
+  align-self: stretch;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.password-strength-indicator {
+  width: 100%;
+  height: max-content;
+  min-width: 75px;
+  min-height: null;
+  max-width: 100%;
+}

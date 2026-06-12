@@ -1,0 +1,48 @@
+<div class="row-layout login-form-container">
+  <form class="column-layout login-form">
+    <div class="column-layout login-header">
+      <h4 class="content">
+        VA Classess Student Portal
+      </h4>
+      <h6 class="content">
+        Our own online classes portal
+      </h6>
+    </div>
+    <div class="column-layout login-credentials">
+      <igx-input-group type="border" class="email-input">
+        <input type="email" [(ngModel)]="value" placeholder="Enter your student ID" required="true" igxInput #igxInput />
+        <label igxLabel>Student ID</label>
+        @if (igxInput.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="email-input">
+        <input type="password" [(ngModel)]="value1" placeholder="Enter your password" required="true" igxInput #igxInput1 />
+        <label igxLabel>Password</label>
+        @if (igxInput1.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <div class="row-layout remember-me-forgot-password-row">
+        <igx-checkbox labelPosition="after" [(ngModel)]="checked" class="remember-me-checkbox">
+          Remember me
+        </igx-checkbox>
+        <a href="#" target="_blank" class="ig-typography__body-2 forgot-password-link">
+          Forgot password?
+        </a>
+      </div>
+      <button igxButton="contained" type="submit" class="login-button">
+        Login
+      </button>
+    </div>
+    <div class="row-layout login-footer">
+      <p class="ig-typography__body-2 content">
+        Don't have an account?
+      </p>
+      <a href="#" target="_blank" class="ig-typography__body-2 register-link">
+        Sign Up
+      </a>
+    </div>
+  </form>
+  <img src="/assets/a-high-resolution-modern-image-7d98bdd876cd.png" alt="" class="login-image" />
+</div>

@@ -1,0 +1,22 @@
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="learner-drive-navigation-drawer">
+  <ng-template igxDrawer>
+    <div igxDrawerItem>
+      <span>Organization Drive</span>
+    </div>
+    <div igxDrawerItem>
+      <span>My Drive</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Shared</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Image Library</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout learner-drive-content">
+  <img src="https://picsum.photos/200/150" alt="" class="learner-drive-empty-image" />
+  <p class="learner-drive-empty-text">
+    Your activities will be shown here.
+  </p>
+</div>

@@ -1,0 +1,13 @@
+<div class="column-layout student-session-credit-container">
+  <h3 class="content">
+    Student Session Credits
+  </h3>
+  <p class="content">
+    View and manage student session credits.
+  </p>
+  <igx-grid [data]="studentCreditsCreditsData" primaryKey="student_name" [allowFiltering]="true" filterMode="excelStyleFilter" class="student-session-credit-grid">
+    <igx-column field="student_name" header="Student Name" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="remaining_credits" header="Remaining Credits" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+    <igx-column field="student_name" header="Last Updated" [filterable]="true" [sortable]="true" [selectable]="false"></igx-column>
+  </igx-grid>
+</div>

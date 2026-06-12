@@ -1,0 +1,88 @@
+<h3 class="content">
+  Student Dashboard
+</h3>
+<p class="content">
+  Welcome to your personalized student dashboard. Stay updated on your progress, upcoming sessions, and course activities.
+</p>
+<div class="row-layout student-dashboard-metrics-row">
+  <igx-card class="student-upcoming-sessions-card">
+    <igx-card-header>
+      <div igxCardThumbnail>
+        <igx-avatar shape="circle" class="avatar-t-1e-2-2b avatar-t-1e-2-2b_1">
+          <igx-icon class="icon">
+            event
+          </igx-icon>
+        </igx-avatar>
+      </div>
+      <h3 igxCardHeaderTitle>
+        Upcoming Sessions
+      </h3>
+      <h5 igxCardHeaderSubtitle>
+        5
+      </h5>
+    </igx-card-header>
+  </igx-card>
+  <igx-card class="student-upcoming-sessions-card">
+    <igx-card-header>
+      <div igxCardThumbnail>
+        <igx-avatar shape="circle" class="avatar-y-6pax avatar-y-6pax_1">
+          <igx-icon class="icon_1">
+            school
+          </igx-icon>
+        </igx-avatar>
+      </div>
+      <h3 igxCardHeaderTitle>
+        Completed Courses
+      </h3>
+      <h5 igxCardHeaderSubtitle>
+        12
+      </h5>
+    </igx-card-header>
+  </igx-card>
+  <igx-card class="student-upcoming-sessions-card">
+    <igx-card-header>
+      <div igxCardThumbnail>
+        <igx-avatar shape="circle" class="avatar-olwzmj avatar-olwzmj_1">
+          <igx-icon class="icon_2">
+            assignment_late
+          </igx-icon>
+        </igx-avatar>
+      </div>
+      <h3 igxCardHeaderTitle>
+        Pending Assignments
+      </h3>
+      <h5 igxCardHeaderSubtitle>
+        3
+      </h5>
+    </igx-card-header>
+  </igx-card>
+</div>
+<div class="column-layout student-recent-activity-section">
+  <p class="ig-typography__subtitle-1 content">
+    Recent Activity
+  </p>
+  <igx-list class="student-recent-activity-list">
+    <igx-list-item [selected]="this.studentRecentActivityListSelectedItem != null && this.studentRecentActivityListSelectedItem === '0'" (click)="studentRecentActivityListSelectedItem = '0'">
+      <span igxListThumbnail>
+        <igx-avatar shape="circle" class="avatar-3u-4q-6s">
+          <igx-icon>
+            school
+          </igx-icon>
+        </igx-avatar>
+      </span>
+      <span igxListLineTitle>Joined 'Algebra Basics'</span>
+      <span igxListLineSubTitle>Mathematics Course</span>
+    </igx-list-item>
+    <igx-list-item [selected]="this.studentRecentActivityListSelectedItem != null && this.studentRecentActivityListSelectedItem === '1'" (click)="studentRecentActivityListSelectedItem = '1'">
+      <span igxListThumbnail>
+        <igx-avatar shape="circle" class="avatar-3u-4q-6s">
+          <igx-icon>
+            assignment_turned_in
+          </igx-icon>
+        </igx-avatar>
+      </span>
+      <span igxListLineTitle>Submitted 'Homework 1'</span>
+      <span igxListLineSubTitle>Physics Assignment</span>
+    </igx-list-item>
+  </igx-list>
+</div>

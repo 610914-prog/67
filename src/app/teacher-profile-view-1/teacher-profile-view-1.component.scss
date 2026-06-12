@@ -1,0 +1,32 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+}
+.teacher-profile-title {
+  height: max-content;
+  min-width: min-content;
+}
+.teacher-profile-avatar {
+  object-fit: cover;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  min-width: 100px;
+  min-height: 100px;
+  max-width: 100px;
+  max-height: 100px;
+  flex-shrink: 0;
+}
+.teacher-profile-name {
+  height: max-content;
+  min-width: min-content;
+}
+.teacher-profile-save-button {
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}

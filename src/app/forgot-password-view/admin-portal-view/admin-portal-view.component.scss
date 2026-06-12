@@ -1,0 +1,50 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+}
+.admin-navbar {
+  height: max-content;
+  min-width: min-content;
+}
+.admin-nav-drawer {
+  min-width: min-content;
+  min-height: 0;
+  max-width: 320px;
+  flex-shrink: 0;
+}
+.admin-portal-view-container {
+  overflow: auto;
+  position: relative;
+  padding: 24px;
+  min-width: 0;
+  min-height: 0;
+  flex-grow: 1;
+}
+.navbar-content {
+  gap: 1rem;
+}
+.admin-navbar-notifications {
+  --ig-size: var(--ig-size-large);
+}
+.h6 {
+  margin: 0;
+}
+.row-layout {
+  display: flex;
+}
+.admin-portal-content {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}

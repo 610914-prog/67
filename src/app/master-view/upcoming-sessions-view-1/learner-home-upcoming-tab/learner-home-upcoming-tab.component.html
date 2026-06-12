@@ -1,0 +1,47 @@
+<div class="row-layout learner-sessions-header">
+  <igx-icon class="learner-back-arrow">
+    arrow_back
+  </igx-icon>
+  <igx-icon class="learner-back-arrow">
+    refresh
+  </igx-icon>
+  <igx-input-group type="box" class="learner-session-search">
+    <igx-prefix>
+      <igx-icon class="learner-back-arrow">
+        search
+      </igx-icon>
+    </igx-prefix>
+    <input type="text" [(ngModel)]="value" placeholder="Enter session title" igxInput />
+    <label igxLabel>Label</label>
+  </igx-input-group>
+</div>
+<igx-tabs class="learner-sessions-tabs">
+  <igx-tab-item class="learner-sessions-tab-upcoming">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Upcoming</span>
+    </igx-tab-header>
+  </igx-tab-item>
+  <igx-tab-item class="learner-sessions-tab-upcoming">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Past</span>
+    </igx-tab-header>
+  </igx-tab-item>
+  <igx-tab-item class="learner-sessions-tab-upcoming">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Summary</span>
+    </igx-tab-header>
+  </igx-tab-item>
+  <igx-tab-item class="learner-sessions-tab-upcoming">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Book a Session</span>
+    </igx-tab-header>
+  </igx-tab-item>
+</igx-tabs>
+<div class="column-layout no-upcoming-sessions-message">
+  <igx-icon class="no-upcoming-sessions-icon">
+    event_busy
+  </igx-icon>
+  <p class="no-upcoming-sessions-text">
+    There is no upcoming session..
+  </p>
+</div>

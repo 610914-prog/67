@@ -1,0 +1,99 @@
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="drive-navigation-drawer">
+  <ng-template igxDrawer>
+    <div igxDrawerItem>
+      <span>My Drive</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Shared</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Image Library</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Recordings</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Whiteboards</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout drive-content">
+  <div class="row-layout drive-header">
+    <h3 class="drive-view-title">
+      Drive
+    </h3>
+    <igx-select type="box" class="drive-select">
+      <igx-select-item value="my">
+        My Drive
+      </igx-select-item>
+      <igx-select-item value="shared">
+        Shared Drives
+      </igx-select-item>
+      <label igxLabel>Folder</label>
+    </igx-select>
+    <igx-input-group type="box" class="drive-search-input">
+      <igx-prefix>
+        <igx-icon class="icon-1k-5jisr">
+          search
+        </igx-icon>
+      </igx-prefix>
+      <input type="text" [(ngModel)]="value" placeholder="Search files..." igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+  </div>
+  <igx-list class="drive-files-list">
+    <igx-list-item [selected]="this.driveFilesListSelectedItem != null && this.driveFilesListSelectedItem === '0'" (click)="driveFilesListSelectedItem = '0'">
+      <span igxListThumbnail>
+        <igx-avatar shape="circle" class="avatar-njr-5-4">
+          <igx-icon>
+            picture_as_pdf
+          </igx-icon>
+        </igx-avatar>
+      </span>
+      <span igxListLineTitle>Gaurav Worksheet - Exponent and Power.pdf</span>
+      <span igxListLineSubTitle>Subtitle...</span>
+      <span igxListAction>
+        <igx-icon class="icon-1k-5jisr">
+          more_vert
+        </igx-icon>
+      </span>
+    </igx-list-item>
+    <igx-list-item [selected]="this.driveFilesListSelectedItem != null && this.driveFilesListSelectedItem === '1'" (click)="driveFilesListSelectedItem = '1'">
+      <span igxListThumbnail>
+        <igx-avatar shape="circle" class="avatar-njr-5-4">
+          <igx-icon>
+            description
+          </igx-icon>
+        </igx-avatar>
+      </span>
+      <span igxListLineTitle>Lecture Notes - Algebra.docx</span>
+      <span igxListLineSubTitle>Subtitle...</span>
+      <span igxListAction>
+        <igx-icon class="icon-1k-5jisr">
+          more_vert
+        </igx-icon>
+      </span>
+    </igx-list-item>
+    <igx-list-item [selected]="this.driveFilesListSelectedItem != null && this.driveFilesListSelectedItem === '2'" (click)="driveFilesListSelectedItem = '2'">
+      <span igxListThumbnail>
+        <igx-avatar shape="circle" class="avatar-njr-5-4">
+          <igx-icon>
+            slideshow
+          </igx-icon>
+        </igx-avatar>
+      </span>
+      <span igxListLineTitle>Presentation - Biology.pptx</span>
+      <span igxListLineSubTitle>Subtitle...</span>
+      <span igxListAction>
+        <igx-icon class="icon-1k-5jisr">
+          more_vert
+        </igx-icon>
+      </span>
+    </igx-list-item>
+  </igx-list>
+  <button igxButton="fab" class="drive-add-button">
+    <igx-icon>
+      add
+    </igx-icon>
+  </button>
+</div>

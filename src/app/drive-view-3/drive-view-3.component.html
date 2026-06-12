@@ -1,0 +1,211 @@
+<div class="row-layout drive-management-row">
+  <div class="column-layout drive-management-column">
+    <div class="row-layout drive-header-buttons">
+      <div class="column-layout drive-header-text">
+        <h3 class="content">
+          My Drive
+        </h3>
+        <p class="content">
+          Access your personal and shared learning materials.
+        </p>
+      </div>
+      <div class="row-layout drive-action-buttons">
+        <button igxButton="contained" type="button" class="upload-file-button">
+          <igx-icon>
+            cloud_upload
+          </igx-icon>
+          <span>Upload File</span>
+        </button>
+        <button igxButton="outlined" type="button" class="upload-file-button">
+          Create Folder
+        </button>
+      </div>
+    </div>
+    <div class="row-layout drive-filter-search">
+      <igx-input-group type="search" class="drive-search-input">
+        <igx-prefix>
+          <igx-icon class="drive-search-icon">
+            search
+          </igx-icon>
+        </igx-prefix>
+        <input type="search" [(ngModel)]="value" placeholder="Search files..." igxInput />
+        <label igxLabel>Label</label>
+      </igx-input-group>
+      <div class="row-layout drive-filter-dropdowns">
+        <igx-select type="box" placeholder="Filter by type" class="filter-file-type">
+          <igx-select-item value="all">
+            All Types
+          </igx-select-item>
+          <igx-select-item value="documents">
+            Documents
+          </igx-select-item>
+          <igx-select-item value="images">
+            Images
+          </igx-select-item>
+          <igx-select-item value="videos">
+            Videos
+          </igx-select-item>
+        </igx-select>
+        <igx-select type="box" placeholder="Filter by shared status" class="filter-file-type">
+          <igx-select-item value="all">
+            All
+          </igx-select-item>
+          <igx-select-item value="shared">
+            Shared with me
+          </igx-select-item>
+          <igx-select-item value="my-files">
+            My Files
+          </igx-select-item>
+        </igx-select>
+      </div>
+    </div>
+    <div class="column-layout drive-card-layout-section">
+      <div class="row-layout drive-cards-row">
+        <igx-card class="drive-card-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              Algebra Notes.pdf
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Last Modified: 2023-11-10
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout drive-card-1-content">
+              <div class="row-layout drive-card-1-info">
+                <div class="row-layout drive-card-1-type">
+                  <igx-icon class="drive-card-1-type-icon">
+                    insert_drive_file
+                  </igx-icon>
+                  <p class="ig-typography__body-2 drive-card-1-type-text">
+                    PDF Document
+                  </p>
+                </div>
+              </div>
+            </div>
+          </igx-card-content>
+        </igx-card>
+        <igx-card class="drive-card-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              Biology Exam Prep.docx
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Last Modified: 2023-11-05
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout drive-card-1-content">
+              <div class="row-layout drive-card-1-info">
+                <div class="row-layout drive-card-1-type">
+                  <igx-icon class="drive-card-1-type-icon">
+                    description
+                  </igx-icon>
+                  <p class="ig-typography__body-2 drive-card-1-type-text">
+                    Word Document
+                  </p>
+                </div>
+              </div>
+            </div>
+          </igx-card-content>
+        </igx-card>
+        <igx-card class="drive-card-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              Physics Lecture.mp4
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Last Modified: 2023-10-28
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout drive-card-1-content">
+              <div class="row-layout drive-card-1-info">
+                <div class="row-layout drive-card-1-type">
+                  <igx-icon class="drive-card-1-type-icon">
+                    movie
+                  </igx-icon>
+                  <p class="ig-typography__body-2 drive-card-1-type-text">
+                    Video File
+                  </p>
+                </div>
+              </div>
+            </div>
+          </igx-card-content>
+        </igx-card>
+        <igx-card class="drive-card-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              Chemistry Practicals.jpg
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Last Modified: 2023-10-20
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout drive-card-1-content">
+              <div class="row-layout drive-card-1-info">
+                <div class="row-layout drive-card-1-type">
+                  <igx-icon class="drive-card-1-type-icon">
+                    image
+                  </igx-icon>
+                  <p class="ig-typography__body-2 drive-card-1-type-text">
+                    Image File
+                  </p>
+                </div>
+              </div>
+            </div>
+          </igx-card-content>
+        </igx-card>
+        <igx-card class="drive-card-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              English Essay Guide.pdf
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Last Modified: 2023-09-15
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout drive-card-1-content">
+              <div class="row-layout drive-card-1-info">
+                <div class="row-layout drive-card-1-type">
+                  <igx-icon class="drive-card-1-type-icon">
+                    insert_drive_file
+                  </igx-icon>
+                  <p class="ig-typography__body-2 drive-card-1-type-text">
+                    PDF Document
+                  </p>
+                </div>
+              </div>
+            </div>
+          </igx-card-content>
+        </igx-card>
+        <igx-card class="drive-card-1">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              History Project.pptx
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              Last Modified: 2023-09-01
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout drive-card-1-content">
+              <div class="row-layout drive-card-1-info">
+                <div class="row-layout drive-card-1-type">
+                  <igx-icon class="drive-card-1-type-icon">
+                    slideshow
+                  </igx-icon>
+                  <p class="ig-typography__body-2 drive-card-1-type-text">
+                    PowerPoint Presentation
+                  </p>
+                </div>
+              </div>
+            </div>
+          </igx-card-content>
+        </igx-card>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,227 @@
+<div class="row-layout sessions-management-row">
+  <div class="column-layout sessions-management-column">
+    <div class="row-layout sessions-header-buttons">
+      <div class="column-layout sessions-header-text">
+        <h3 class="content">
+          Sessions
+        </h3>
+        <p class="content">
+          Manage and view your online classes and tutoring sessions.
+        </p>
+      </div>
+      <div class="row-layout sessions-action-buttons">
+        <button igxButton="contained" type="button" class="add-session-button">
+          <igx-icon>
+            add
+          </igx-icon>
+          <span>Schedule New Session</span>
+        </button>
+        <button igxButton="outlined" type="button" class="add-session-button">
+          Export Sessions
+        </button>
+      </div>
+    </div>
+    <div class="row-layout sessions-filter-search">
+      <igx-input-group type="search" class="sessions-search-input">
+        <igx-prefix>
+          <igx-icon class="sessions-search-icon">
+            search
+          </igx-icon>
+        </igx-prefix>
+        <input type="search" [(ngModel)]="value" placeholder="Search sessions..." igxInput />
+        <label igxLabel>Label</label>
+      </igx-input-group>
+      <div class="row-layout sessions-filter-dropdowns">
+        <igx-select type="box" placeholder="Filter by type" class="filter-session-type">
+          <igx-select-item value="all">
+            All Types
+          </igx-select-item>
+          <igx-select-item value="tutoring">
+            Tutoring
+          </igx-select-item>
+          <igx-select-item value="class">
+            Class
+          </igx-select-item>
+        </igx-select>
+        <igx-select type="box" placeholder="Filter by status" class="filter-session-type">
+          <igx-select-item value="all">
+            All Statuses
+          </igx-select-item>
+          <igx-select-item value="scheduled">
+            Scheduled
+          </igx-select-item>
+          <igx-select-item value="completed">
+            Completed
+          </igx-select-item>
+          <igx-select-item value="cancelled">
+            Cancelled
+          </igx-select-item>
+        </igx-select>
+      </div>
+    </div>
+    <div class="column-layout sessions-card-layout-section">
+      <div class="row-layout sessions-cards-row">
+        <igx-card [horizontal]="true" class="session-card-1">
+          <div class="column-layout group">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Mathematics - Algebra Basics
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Instructor: Mr. Smith
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout session-card-1-content">
+                <p class="session-card-1-description">
+                  Introduction to algebraic concepts, equations, and problem-solving.
+                </p>
+                <div class="row-layout session-card-1-info">
+                  <div class="row-layout session-card-1-duration">
+                    <igx-icon class="session-card-1-duration-icon">
+                      schedule
+                    </igx-icon>
+                    <p class="ig-typography__body-2 session-card-1-duration-text">
+                      60 mins
+                    </p>
+                  </div>
+                  <div class="row-layout session-card-1-duration">
+                    <igx-icon class="session-card-1-duration-icon">
+                      calendar_today
+                    </igx-icon>
+                    <p class="ig-typography__body-2 session-card-1-duration-text">
+                      Dec 15, 2023
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </igx-card-content>
+          </div>
+          <igx-card-media width="200px">
+            <img src="/assets/an-image-representing-mathemat-e97c4e6be2b2.png" alt="" class="image" />
+          </igx-card-media>
+        </igx-card>
+        <igx-card [horizontal]="true" class="session-card-1">
+          <div class="column-layout group">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Physics - Mechanics
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Instructor: Ms. Johnson
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout session-card-1-content">
+                <p class="session-card-1-description">
+                  Fundamental principles of motion, forces, and energy.
+                </p>
+                <div class="row-layout session-card-1-info">
+                  <div class="row-layout session-card-1-duration">
+                    <igx-icon class="session-card-1-duration-icon">
+                      schedule
+                    </igx-icon>
+                    <p class="ig-typography__body-2 session-card-1-duration-text">
+                      90 mins
+                    </p>
+                  </div>
+                  <div class="row-layout session-card-1-duration">
+                    <igx-icon class="session-card-1-duration-icon">
+                      calendar_today
+                    </igx-icon>
+                    <p class="ig-typography__body-2 session-card-1-duration-text">
+                      Dec 18, 2023
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </igx-card-content>
+          </div>
+          <igx-card-media width="200px">
+            <img src="/assets/an-image-representing-physics-838253f91a53.png" alt="" class="image" />
+          </igx-card-media>
+        </igx-card>
+        <igx-card [horizontal]="true" class="session-card-1">
+          <div class="column-layout group">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                English Literature - Poetry
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Instructor: Dr. Davis
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout session-card-1-content">
+                <p class="session-card-1-description">
+                  Exploring classic and contemporary poetry.
+                </p>
+                <div class="row-layout session-card-1-info">
+                  <div class="row-layout session-card-1-duration">
+                    <igx-icon class="session-card-1-duration-icon">
+                      schedule
+                    </igx-icon>
+                    <p class="ig-typography__body-2 session-card-1-duration-text">
+                      75 mins
+                    </p>
+                  </div>
+                  <div class="row-layout session-card-1-duration">
+                    <igx-icon class="session-card-1-duration-icon">
+                      calendar_today
+                    </igx-icon>
+                    <p class="ig-typography__body-2 session-card-1-duration-text">
+                      Dec 20, 2023
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </igx-card-content>
+          </div>
+          <igx-card-media width="200px">
+            <img src="/assets/an-image-representing-english-82f1b4104d4b.png" alt="" class="image" />
+          </igx-card-media>
+        </igx-card>
+        <igx-card [horizontal]="true" class="session-card-1">
+          <div class="column-layout group">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                History - World War II
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Instructor: Prof. Brown
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout session-card-1-content">
+                <p class="session-card-1-description">
+                  Detailed study of the causes, events, and consequences of World War II.
+                </p>
+                <div class="row-layout session-card-1-info">
+                  <div class="row-layout session-card-1-duration">
+                    <igx-icon class="session-card-1-duration-icon">
+                      schedule
+                    </igx-icon>
+                    <p class="ig-typography__body-2 session-card-1-duration-text">
+                      120 mins
+                    </p>
+                  </div>
+                  <div class="row-layout session-card-1-duration">
+                    <igx-icon class="session-card-1-duration-icon">
+                      calendar_today
+                    </igx-icon>
+                    <p class="ig-typography__body-2 session-card-1-duration-text">
+                      Dec 22, 2023
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </igx-card-content>
+          </div>
+          <igx-card-media width="200px">
+            <img src="/assets/an-image-representing-history-88df0f8d845b.png" alt="" class="image" />
+          </igx-card-media>
+        </igx-card>
+      </div>
+    </div>
+  </div>
+</div>

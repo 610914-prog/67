@@ -1,0 +1,78 @@
+:host {
+  height: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+}
+.chat-notification-snackbar {
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}
+.communication-navigation-drawer {
+  min-width: min-content;
+  min-height: 0;
+  max-width: 320px;
+  flex-shrink: 0;
+}
+.communication-search-channels {
+  height: max-content;
+  min-width: min-content;
+}
+.icon-9-9-3kw-2 {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+}
+.communication-view-title {
+  height: max-content;
+  min-width: min-content;
+}
+.message-1 {
+  height: max-content;
+  min-width: min-content;
+  align-self: start;
+}
+.message-2 {
+  height: max-content;
+  min-width: min-content;
+  align-self: end;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.communication-content {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.communication-tabs {
+  height: max-content;
+  min-width: 0;
+  min-height: 0;
+}
+.communication-tab-discussion {
+  min-width: 100%;
+}
+.discussion-messages {
+  justify-content: flex-end;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}

@@ -1,0 +1,19 @@
+<div class="row-layout student-profile-container">
+  <div class="column-layout student-profile-column">
+    <h3 class="student-profile-title">
+      My Profile
+    </h3>
+    <img src="https://picsum.photos/seed/student/100/100" alt="" class="student-profile-avatar" />
+    <igx-input-group type="box" class="student-profile-name">
+      <input type="text" [(ngModel)]="value" igxInput />
+      <label igxLabel>Name</label>
+    </igx-input-group>
+    <igx-input-group type="box" class="student-profile-name">
+      <input type="text" [(ngModel)]="value1" igxInput />
+      <label igxLabel>Email</label>
+    </igx-input-group>
+    <button igxButton="contained" type="button" class="student-profile-save-button">
+      Save Changes
+    </button>
+  </div>
+</div>

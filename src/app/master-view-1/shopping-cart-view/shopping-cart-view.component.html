@@ -1,0 +1,151 @@
+<igx-navbar class="shopping-cart-navbar">
+  <igx-navbar-action>
+    <button igxIconButton="flat">
+      <igx-icon>
+        menu
+      </igx-icon>
+    </button>
+  </igx-navbar-action>
+  <igx-navbar-title class="navbar-content">
+    <h6 class="h6">
+      Shopping Cart
+    </h6>
+  </igx-navbar-title>
+</igx-navbar>
+<div class="row-layout shopping-cart-content-row">
+  <div class="column-layout shopping-cart-items-column">
+    <h5 class="content">
+      Your Cart Items
+    </h5>
+    @for (item of generate3ShoppingCartItemsForOnlineClassesShoppingCartItems; track item) {
+      <igx-card class="cart-item-card">
+        <igx-card-media height="200px">
+          <img src="https://picsum.photos/seed/{{product_name}}/100/100" alt="" class="image" />
+        </igx-card-media>
+        <igx-card-header>
+          <h3 igxCardHeaderTitle>
+            {{ item.product_name }}
+          </h3>
+          <h5 igxCardHeaderSubtitle>
+            Price: $&#123;&#123;price&#125;&#125;
+          </h5>
+        </igx-card-header>
+        <igx-card-content>
+          <div class="column-layout column-layout-hkunt">
+            <p class="ig-typography__body-2 content">
+              Quantity: &#123;&#123;quantity&#125;&#125;
+            </p>
+          </div>
+        </igx-card-content>
+        <igx-card-actions>
+          <ng-container igxStart>
+            <button igxButton="flat" type="button" class="button-0ch-0nh">
+              <igx-icon>
+                delete
+              </igx-icon>
+              <span>Remove</span>
+            </button>
+          </ng-container>
+          <ng-container igxEnd></ng-container>
+        </igx-card-actions>
+      </igx-card>
+    }
+  </div>
+  <div class="column-layout order-summary-column">
+    <h5 class="content">
+      Order Summary
+    </h5>
+    <div class="column-layout order-summary-details">
+      <div class="column-layout order-summary-products">
+        <div class="row-layout summary-product-item-1">
+          <div class="row-layout summary-product-details-1">
+            <igx-avatar src="/assets/product-image-for-algebra-clas-99c85b2a6dca.png" shape="rounded" class="summary-product-image-1"></igx-avatar>
+            <div class="column-layout summary-product-text-1">
+              <p class="ig-typography__subtitle-1 content">
+                Algebra Class
+              </p>
+              <p class="ig-typography__caption content">
+                Quantity: 1
+              </p>
+            </div>
+          </div>
+          <p class="ig-typography__subtitle-1 content_1">
+            $50.00
+          </p>
+        </div>
+        <div class="row-layout summary-product-item-1">
+          <div class="row-layout summary-product-details-1">
+            <igx-avatar src="/assets/product-image-for-physics-lab-677bebbcda6f.png" shape="rounded" class="summary-product-image-1"></igx-avatar>
+            <div class="column-layout summary-product-text-1">
+              <p class="ig-typography__subtitle-1 content">
+                Physics Lab
+              </p>
+              <p class="ig-typography__caption content">
+                Quantity: 1
+              </p>
+            </div>
+          </div>
+          <p class="ig-typography__subtitle-1 content_1">
+            $75.00
+          </p>
+        </div>
+      </div>
+      <div class="column-layout order-summary-calculations">
+        <div class="row-layout summary-product-item-1">
+          <p class="content">
+            Subtotal
+          </p>
+          <p class="ig-typography__subtitle-1 content_1">
+            $125.00
+          </p>
+        </div>
+        <div class="row-layout summary-product-item-1">
+          <p class="content">
+            Shipping
+          </p>
+          <p class="ig-typography__subtitle-1 content_1">
+            $0.00
+          </p>
+        </div>
+        <div class="row-layout summary-product-item-1">
+          <p class="content">
+            Tax (8%)
+          </p>
+          <p class="ig-typography__subtitle-1 content_1">
+            $10.00
+          </p>
+        </div>
+      </div>
+      <div class="row-layout order-total-row">
+        <h6 class="content">
+          Total
+        </h6>
+        <h5 class="content_1">
+          $135.00
+        </h5>
+      </div>
+    </div>
+    <button igxButton="contained" type="button" class="button-0ch-0nh">
+      Proceed to Checkout
+    </button>
+  </div>
+</div>
+<div class="row-layout footer-row">
+  <p class="ig-typography__body-2 footer-copyright">
+    2023 VA Classes - All Rights Reserved
+  </p>
+  <div class="row-layout footer-links">
+    <a class="ig-typography__body-2 footer-link-privacy">
+      Privacy Policy
+    </a>
+    <a class="ig-typography__body-2 footer-link-privacy">
+      Terms of Service
+    </a>
+    <a class="ig-typography__body-2 footer-link-privacy">
+      FAQ
+    </a>
+    <a class="ig-typography__body-2 footer-link-privacy">
+      Contact Us
+    </a>
+  </div>
+</div>

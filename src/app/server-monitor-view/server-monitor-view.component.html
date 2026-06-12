@@ -1,0 +1,31 @@
+<div class="column-layout server-monitor-container">
+  <h3 class="content">
+    Server Monitoring &amp; Logs
+  </h3>
+  <p class="content">
+    Live User Activity
+  </p>
+  <igx-list class="user-activity-list">
+    <igx-list-item [selected]="this.userActivityListSelectedItem != null && this.userActivityListSelectedItem === '0'" (click)="userActivityListSelectedItem = '0'">
+      <span igxListThumbnail>
+        <igx-avatar initials="JD" shape="circle" class="user-activity-avatar-1"></igx-avatar>
+      </span>
+      <span igxListLineTitle>John Doe</span>
+      <span igxListLineSubTitle>Signed in from Chrome on Windows</span>
+    </igx-list-item>
+    <igx-list-item [selected]="this.userActivityListSelectedItem != null && this.userActivityListSelectedItem === '1'" (click)="userActivityListSelectedItem = '1'">
+      <span igxListThumbnail>
+        <igx-avatar initials="JS" shape="circle" class="user-activity-avatar-1"></igx-avatar>
+      </span>
+      <span igxListLineTitle>Jane Smith</span>
+      <span igxListLineSubTitle>Joined Algebra session</span>
+    </igx-list-item>
+  </igx-list>
+  <p class="content">
+    System Logs
+  </p>
+  <igx-input-group type="box" class="system-logs-textarea">
+    <label igxLabel>Label/Placeholder</label>
+    <textarea [(ngModel)]="value" disabled="true" igxInput></textarea>
+  </igx-input-group>
+</div>

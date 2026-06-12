@@ -1,0 +1,28 @@
+<igx-navbar class="learner-summary-navigation-bar">
+  <igx-navbar-title class="navbar-content">
+    <div class="row-layout learner-summary-app-title">
+      <igx-icon class="learner-summary-merit-hub-icon">
+        school
+      </igx-icon>
+      <h6 class="learner-summary-merit-hub-app-name">
+        MeritHub
+      </h6>
+    </div>
+    <button igxButton="flat" type="button" class="learner-summary-home-nav">
+      Home
+    </button>
+  </igx-navbar-title>
+  <button igxIconButton="flat" class="learner-summary-notifications-nav-icon">
+    <igx-icon class="icon">
+      notifications
+    </igx-icon>
+  </button>
+  <button igxIconButton="flat" class="learner-summary-notifications-nav-icon">
+    <igx-icon class="icon">
+      account_circle
+    </igx-icon>
+  </button>
+</igx-navbar>
+<div class="learner-summary-home-view-container">
+  <router-outlet></router-outlet>
+</div>

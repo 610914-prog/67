@@ -1,0 +1,71 @@
+:host {
+  height: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+}
+.content {
+  height: max-content;
+  min-width: min-content;
+}
+.icon-e-7tfp-5 {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+}
+.learner-no-quizzes-icon {
+  --size: 48px;
+  font-size: 48px;
+  width: 48px;
+  height: 48px;
+}
+.row-layout {
+  display: flex;
+}
+.learner-quizzes-header {
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.learner-quizzes-tabs {
+  height: max-content;
+  min-width: 0;
+  min-height: 0;
+}
+.learner-quizzes-tab-quizzes {
+  min-width: 100%;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.learner-no-quizzes-message {
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.learner-quizzes-search-input {
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}
+.learner-quizzes-filter-select {
+  min-width: 180px;
+  flex-shrink: 0;
+}

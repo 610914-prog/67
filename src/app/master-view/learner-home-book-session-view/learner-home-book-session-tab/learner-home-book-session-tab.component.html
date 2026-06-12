@@ -1,0 +1,79 @@
+<div class="row-layout learner-book-sessions-header">
+  <igx-icon class="learner-book-back-arrow">
+    arrow_back
+  </igx-icon>
+  <igx-icon class="learner-book-back-arrow">
+    refresh
+  </igx-icon>
+  <igx-input-group type="box" class="learner-book-session-search">
+    <igx-prefix>
+      <igx-icon class="learner-book-back-arrow">
+        search
+      </igx-icon>
+    </igx-prefix>
+    <input type="text" [(ngModel)]="value" placeholder="Enter session title" igxInput />
+    <label igxLabel>Label</label>
+  </igx-input-group>
+</div>
+<igx-tabs class="learner-book-sessions-tabs">
+  <igx-tab-item class="learner-book-sessions-tab-upcoming">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Upcoming</span>
+    </igx-tab-header>
+  </igx-tab-item>
+  <igx-tab-item class="learner-book-sessions-tab-upcoming">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Past</span>
+    </igx-tab-header>
+  </igx-tab-item>
+  <igx-tab-item class="learner-book-sessions-tab-upcoming">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Summary</span>
+    </igx-tab-header>
+  </igx-tab-item>
+  <igx-tab-item class="learner-book-sessions-tab-upcoming">
+    <igx-tab-header>
+      <span igxTabHeaderLabel>Book a Session</span>
+    </igx-tab-header>
+  </igx-tab-item>
+</igx-tabs>
+<h3 class="content">
+  Book a Session
+</h3>
+<p class="content">
+  You can browse available services and book a private session.
+</p>
+<igx-card class="book-service-card">
+  <igx-card-header>
+    <div igxCardThumbnail>
+      <img src="https://picsum.photos/50/50" alt="" class="book-service-image" />
+    </div>
+    <h3 igxCardHeaderTitle>
+      Title goes here...
+    </h3>
+    <h5 igxCardHeaderSubtitle>
+      Subtitle goes here...
+    </h5>
+  </igx-card-header>
+  <igx-card-content>
+    <div class="column-layout book-service-details">
+      <h5 class="content">
+        Physics Tutoring
+      </h5>
+      <p class="content">
+        Duration: 45 mins
+      </p>
+      <p class="ig-typography__caption content">
+        Required Credits: 75
+      </p>
+    </div>
+  </igx-card-content>
+  <igx-card-actions>
+    <ng-container igxStart>
+      <button igxButton="contained" type="button" class="book-session-action">
+        Book Session
+      </button>
+    </ng-container>
+    <ng-container igxEnd></ng-container>
+  </igx-card-actions>
+</igx-card>

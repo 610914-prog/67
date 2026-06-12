@@ -1,0 +1,75 @@
+<igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" class="quizzestests-navigation-drawer">
+  <ng-template igxDrawer>
+    <div igxDrawerItem>
+      <span>Admin Console</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Sessions</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Courses</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Calendar</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Drive</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Quizzes/Tests</span>
+    </div>
+    <div igxDrawerItem>
+      <span>Communication</span>
+    </div>
+  </ng-template>
+</igx-nav-drawer>
+<div class="column-layout quizzestests-content">
+  <div class="row-layout quizzestests-header">
+    <h3 class="content">
+      Quizzes/Tests
+    </h3>
+    <igx-input-group type="box" class="quizzes-tests-search-input">
+      <igx-prefix>
+        <igx-icon class="icon-fzpvk-9">
+          search
+        </igx-icon>
+      </igx-prefix>
+      <input type="text" [(ngModel)]="value" placeholder="Search quizzes..." igxInput />
+      <label igxLabel>Label</label>
+    </igx-input-group>
+    <igx-select type="box" class="quizzes-tests-filter-select">
+      <igx-select-item value="all">
+        All
+      </igx-select-item>
+      <igx-select-item value="draft">
+        Draft
+      </igx-select-item>
+      <label igxLabel>Filter by</label>
+    </igx-select>
+  </div>
+  <igx-tabs class="quizzes-tests-tabs">
+    <igx-tab-item class="quizzes-tests-tab-quizzes">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>Quizzes</span>
+      </igx-tab-header>
+    </igx-tab-item>
+    <igx-tab-item class="quizzes-tests-tab-quizzes">
+      <igx-tab-header>
+        <span igxTabHeaderLabel>Question Bank</span>
+      </igx-tab-header>
+    </igx-tab-item>
+  </igx-tabs>
+  <div class="column-layout no-quizzes-message">
+    <igx-icon class="no-quizzes-icon">
+      quiz_off
+    </igx-icon>
+    <p class="content">
+      You have not created any quiz/test yet. You can create a new quiz by clicking the create button at the bottom-right corner of this window.
+    </p>
+  </div>
+  <button igxButton="fab" class="quizzes-add-button">
+    <igx-icon>
+      add
+    </igx-icon>
+  </button>
+</div>

@@ -1,0 +1,88 @@
+<h3 class="content">
+  Teacher Dashboard
+</h3>
+<p class="content">
+  Welcome to your teacher dashboard. Manage your students, assignments, and courses.
+</p>
+<div class="row-layout teacher-dashboard-metrics-row">
+  <igx-card class="teacher-total-students-card">
+    <igx-card-header>
+      <div igxCardThumbnail>
+        <igx-avatar shape="circle" class="avatar-le-4msl avatar-le-4msl_1">
+          <igx-icon class="icon">
+            groups
+          </igx-icon>
+        </igx-avatar>
+      </div>
+      <h3 igxCardHeaderTitle>
+        Total Students
+      </h3>
+      <h5 igxCardHeaderSubtitle>
+        30
+      </h5>
+    </igx-card-header>
+  </igx-card>
+  <igx-card class="teacher-total-students-card">
+    <igx-card-header>
+      <div igxCardThumbnail>
+        <igx-avatar shape="circle" class="avatar-hnwh-0t avatar-hnwh-0t_1">
+          <igx-icon class="icon_1">
+            grading
+          </igx-icon>
+        </igx-avatar>
+      </div>
+      <h3 igxCardHeaderTitle>
+        Pending Grading
+      </h3>
+      <h5 igxCardHeaderSubtitle>
+        10
+      </h5>
+    </igx-card-header>
+  </igx-card>
+  <igx-card class="teacher-total-students-card">
+    <igx-card-header>
+      <div igxCardThumbnail>
+        <igx-avatar shape="circle" class="avatar-2gc-6ev avatar-2gc-6ev_1">
+          <igx-icon class="icon_2">
+            event
+          </igx-icon>
+        </igx-avatar>
+      </div>
+      <h3 igxCardHeaderTitle>
+        Upcoming Sessions
+      </h3>
+      <h5 igxCardHeaderSubtitle>
+        5
+      </h5>
+    </igx-card-header>
+  </igx-card>
+</div>
+<div class="column-layout teacher-recent-activity-section">
+  <p class="ig-typography__subtitle-1 content">
+    Recent Activity
+  </p>
+  <igx-list class="teacher-recent-activity-list">
+    <igx-list-item [selected]="this.teacherRecentActivityListSelectedItem != null && this.teacherRecentActivityListSelectedItem === '0'" (click)="teacherRecentActivityListSelectedItem = '0'">
+      <span igxListThumbnail>
+        <igx-avatar shape="circle" class="avatar-5-4p-6eh">
+          <igx-icon>
+            assignment_turned_in
+          </igx-icon>
+        </igx-avatar>
+      </span>
+      <span igxListLineTitle>Graded Algebra Quiz 1</span>
+      <span igxListLineSubTitle>Student: Jane Doe</span>
+    </igx-list-item>
+    <igx-list-item [selected]="this.teacherRecentActivityListSelectedItem != null && this.teacherRecentActivityListSelectedItem === '1'" (click)="teacherRecentActivityListSelectedItem = '1'">
+      <span igxListThumbnail>
+        <igx-avatar shape="circle" class="avatar-5-4p-6eh">
+          <igx-icon>
+            report
+          </igx-icon>
+        </igx-avatar>
+      </span>
+      <span igxListLineTitle>Created new assignment</span>
+      <span igxListLineSubTitle>Physics Lab Report</span>
+    </igx-list-item>
+  </igx-list>
+</div>
